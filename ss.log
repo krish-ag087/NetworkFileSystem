@@ -1,0 +1,389 @@
+[2025-11-20 16:00:50] [SS] [INFO] Storage Server starting...
+[2025-11-20 16:00:50] [SS] [INFO] [127.0.0.1:8080] Connected to Name Server at 127.0.0.1:8080
+[2025-11-20 16:00:50] [SS] [INFO] Discovered files: 
+[2025-11-20 16:00:50] [SS] [INFO] Sent registration to NM
+[2025-11-20 16:00:54] [SS] [INFO] Storage Server starting...
+[2025-11-20 16:00:54] [SS] [INFO] [127.0.0.1:8080] Connected to Name Server at 127.0.0.1:8080
+[2025-11-20 16:00:54] [SS] [INFO] Discovered files: 
+[2025-11-20 16:00:54] [SS] [INFO] Sent registration to NM
+[2025-11-20 16:04:57] [SS] [INFO] Storage Server starting...
+[2025-11-20 16:04:57] [SS] [INFO] [127.0.0.1:8080] Connected to Name Server at 127.0.0.1:8080
+[2025-11-20 16:04:57] [SS] [INFO] Discovered files: 
+[2025-11-20 16:04:57] [SS] [INFO] Sent registration to NM
+[2025-11-20 16:05:51] [SS] [INFO] NM Request: CREATE project
+[2025-11-20 16:05:51] [SS] [INFO] File created successfully: project
+[2025-11-20 16:06:32] [SS] [INFO] NM Request: CREATE project_plan.txt
+[2025-11-20 16:06:32] [SS] [INFO] File created successfully: project_plan.txt
+[2025-11-20 16:07:34] [SS] [INFO] Client Request: WRITE project_plan.txt
+[2025-11-20 16:07:53] [SS] [INFO] WRITE completed successfully: project_plan.txt (sentence 0, 2 total sentences)
+[2025-11-20 16:08:04] [SS] [INFO] Client Request: READ project_plan.txt
+[2025-11-20 16:08:04] [SS] [INFO] READ completed: project_plan.txt (28 bytes sent)
+[2025-11-20 16:45:35] [SS] [INFO] Storage Server starting...
+[2025-11-20 16:45:35] [SS] [INFO] [127.0.0.1:8080] Connected to Name Server at 127.0.0.1:8080
+[2025-11-20 16:45:35] [SS] [INFO] Discovered files: project_plan.txt
+[2025-11-20 16:45:35] [SS] [INFO] Sent registration to NM
+[2025-11-20 16:46:28] [SS] [INFO] NM Request: CREATE project_plann.txt
+[2025-11-20 16:46:28] [SS] [INFO] File created successfully: project_plann.txt
+[2025-11-20 16:47:03] [SS] [INFO] Storage Server starting...
+[2025-11-20 16:47:03] [SS] [INFO] [127.0.0.1:8080] Connected to Name Server at 127.0.0.1:8080
+[2025-11-20 16:47:03] [SS] [INFO] Discovered files: project_plan.txt project_plann.txt
+[2025-11-20 16:47:03] [SS] [INFO] Sent registration to NM
+[2025-11-20 16:47:59] [SS] [INFO] Storage Server starting...
+[2025-11-20 16:47:59] [SS] [INFO] [127.0.0.1:8080] Connected to Name Server at 127.0.0.1:8080
+[2025-11-20 16:47:59] [SS] [INFO] Discovered files: 
+[2025-11-20 16:47:59] [SS] [INFO] Sent registration to NM
+[2025-11-20 16:48:26] [SS] [INFO] NM Request: CREATE project_plan.txt
+[2025-11-20 16:48:26] [SS] [INFO] File created successfully: project_plan.txt
+[2025-11-20 16:48:33] [SS] [INFO] Client Request: WRITE project_plan.txt
+[2025-11-20 16:48:46] [SS] [INFO] WRITE completed successfully: project_plan.txt (sentence 0, 2 total sentences)
+[2025-11-20 16:48:53] [SS] [INFO] Client Request: READ project_plan.txt
+[2025-11-20 16:48:53] [SS] [INFO] READ completed: project_plan.txt (28 bytes sent)
+[2025-11-20 16:49:39] [SS] [INFO] Client Request: READ project_plan.txt
+[2025-11-20 16:49:39] [SS] [INFO] READ completed: project_plan.txt (28 bytes sent)
+[2025-11-20 16:50:59] [SS] [INFO] Client Request: WRITE project_plan.txt
+[2025-11-20 16:51:34] [SS] [INFO] WRITE completed successfully: project_plan.txt (sentence 1, 3 total sentences)
+[2025-11-20 16:51:51] [SS] [INFO] Client Request: READ project_plan.txt
+[2025-11-20 16:51:51] [SS] [INFO] READ completed: project_plan.txt (54 bytes sent)
+[2025-11-20 16:53:39] [SS] [INFO] Client Request: WRITE project_plan.txt
+[2025-11-20 16:53:49] [SS] [INFO] Client Request: WRITE project_plan.txt
+[2025-11-20 16:53:56] [SS] [INFO] Client Request: WRITE project_plan.txt
+[2025-11-20 16:54:13] [SS] [INFO] WRITE completed successfully: project_plan.txt (sentence 0, 3 total sentences)
+[2025-11-20 16:55:03] [SS] [INFO] WRITE completed successfully: project_plan.txt (sentence 1, 4 total sentences)
+[2025-11-20 16:55:13] [SS] [INFO] Client Request: READ project_plan.txt
+[2025-11-20 16:55:13] [SS] [INFO] READ completed: project_plan.txt (92 bytes sent)
+[2025-11-20 16:56:02] [SS] [INFO] Client Request: UNDO project_plan.txt
+[2025-11-20 16:56:02] [SS] [INFO] UNDO successful: project_plan.txt
+[2025-11-20 16:56:09] [SS] [INFO] Client Request: READ project_plan.txt
+[2025-11-20 16:56:09] [SS] [INFO] READ completed: project_plan.txt (54 bytes sent)
+[2025-11-20 16:56:22] [SS] [INFO] Client Request: STREAM project_plan.txt
+[2025-11-20 16:56:23] [SS] [INFO] STREAM completed: project_plan.txt (11 words streamed)
+[2025-11-20 16:56:35] [SS] [INFO] NM Request: INFO project_plan.txt
+[2025-11-20 16:57:25] [SS] [INFO] NM Request: CREATE script.sh
+[2025-11-20 16:57:25] [SS] [INFO] File created successfully: script.sh
+[2025-11-20 16:57:33] [SS] [INFO] Client Request: WRITE script.sh
+[2025-11-20 16:57:52] [SS] [INFO] WRITE completed successfully: script.sh (sentence 0, 1 total sentences)
+[2025-11-20 16:58:01] [SS] [INFO] NM Request: INTERNAL_FETCH script.sh
+[2025-11-20 16:59:44] [SS] [INFO] NM Request: DELETE project_plan.txt
+[2025-11-20 16:59:44] [SS] [INFO] File deleted successfully: project_plan.txt
+[2025-11-20 17:38:05] [SS] [INFO] Storage Server starting...
+[2025-11-20 17:38:05] [SS] [INFO] [127.0.0.1:8080] Connected to Name Server at 127.0.0.1:8080
+[2025-11-20 17:38:05] [SS] [INFO] Discovered files: 
+[2025-11-20 17:38:05] [SS] [INFO] Sent registration to NM
+[2025-11-20 17:38:12] [SS] [INFO] Storage Server starting...
+[2025-11-20 17:38:12] [SS] [INFO] [127.0.0.1:8080] Connected to Name Server at 127.0.0.1:8080
+[2025-11-20 17:38:12] [SS] [INFO] Discovered files: 
+[2025-11-20 17:38:12] [SS] [INFO] Sent registration to NM
+[2025-11-20 18:02:13] [SS] [INFO] Storage Server starting...
+[2025-11-20 18:02:13] [SS] [INFO] [127.0.0.1:8080] Connected to Name Server at 127.0.0.1:8080
+[2025-11-20 18:02:13] [SS] [INFO] Discovered files: 
+[2025-11-20 18:02:13] [SS] [INFO] Sent registration to NM
+[2025-11-20 18:02:15] [SS] [INFO] Storage Server starting...
+[2025-11-20 18:02:15] [SS] [INFO] [127.0.0.1:8080] Connected to Name Server at 127.0.0.1:8080
+[2025-11-20 18:02:15] [SS] [INFO] Discovered files: 
+[2025-11-20 18:02:15] [SS] [INFO] Sent registration to NM
+[2025-11-20 18:02:54] [SS] [INFO] Storage Server starting...
+[2025-11-20 18:02:54] [SS] [INFO] [127.0.0.1:8080] Connected to Name Server at 127.0.0.1:8080
+[2025-11-20 18:02:54] [SS] [INFO] Discovered files: 
+[2025-11-20 18:02:54] [SS] [INFO] Sent registration to NM
+[2025-11-21 00:50:54] [SS] [INFO] Storage Server starting...
+[2025-11-21 00:51:01] [SS] [INFO] Storage Server starting...
+[2025-11-21 00:51:01] [SS] [INFO] [127.0.0.1:8080] Connected to Name Server at 127.0.0.1:8080
+[2025-11-21 00:51:01] [SS] [INFO] Discovered files: 
+[2025-11-21 00:51:01] [SS] [INFO] Sent registration to NM
+[2025-11-21 00:51:46] [SS] [INFO] NM Request: CREATE 4.txt
+[2025-11-21 00:51:46] [SS] [INFO] File created successfully: 4.txt
+[2025-11-21 16:24:55] [SS] [INFO] Storage Server starting...
+[2025-11-21 16:24:55] [SS] [INFO] [127.0.0.1:8080] Connected to Name Server at 127.0.0.1:8080
+[2025-11-21 16:24:55] [SS] [INFO] Discovered files: 4.txt
+[2025-11-21 16:24:55] [SS] [INFO] Sent registration to NM
+[2025-11-21 16:26:37] [SS] [INFO] NM Request: CREATE "my
+[2025-11-21 16:26:37] [SS] [INFO] File created successfully: "my
+[2025-11-21 16:28:18] [SS] [INFO] Client Request: WRITE "my
+[2025-11-21 16:29:23] [SS] [INFO] WRITE completed successfully: "my (sentence 0, 2 total sentences)
+[2025-11-21 16:29:31] [SS] [INFO] Client Request: READ "my
+[2025-11-21 16:29:31] [SS] [INFO] READ completed: "my (33 bytes sent)
+[2025-11-21 16:31:01] [SS] [INFO] Client Request: STREAM "my
+[2025-11-21 16:31:02] [SS] [INFO] STREAM completed: "my (8 words streamed)
+[2025-11-21 16:31:25] [SS] [INFO] Client Request: STREAM "my
+[2025-11-21 16:31:26] [SS] [INFO] STREAM completed: "my (8 words streamed)
+[2025-11-21 16:34:07] [SS] [INFO] NM Request: CREATE krish.txt
+[2025-11-21 16:34:07] [SS] [INFO] File created successfully: krish.txt
+[2025-11-21 16:36:34] [SS] [INFO] NM Request: CREATE script.sh
+[2025-11-21 16:36:34] [SS] [INFO] File created successfully: script.sh
+[2025-11-21 16:37:16] [SS] [INFO] Client Request: READ script.sh
+[2025-11-21 16:37:16] [SS] [INFO] READ completed: script.sh (12 bytes sent)
+[2025-11-21 16:37:30] [SS] [INFO] NM Request: INTERNAL_FETCH script.sh
+[2025-11-21 16:39:01] [SS] [INFO] NM Request: CREATE tes.sh
+[2025-11-21 16:39:01] [SS] [INFO] File created successfully: tes.sh
+[2025-11-21 16:44:51] [SS] [INFO] Client Request: WRITE "my
+[2025-11-21 16:45:02] [SS] [INFO] Client Request: READ "my
+[2025-11-21 16:45:02] [SS] [INFO] READ completed: "my (33 bytes sent)
+[2025-11-21 16:45:27] [SS] [INFO] WRITE completed successfully: "my (sentence 0, 2 total sentences)
+[2025-11-21 16:45:47] [SS] [INFO] Client Request: READ "my
+[2025-11-21 16:45:47] [SS] [INFO] READ completed: "my (47 bytes sent)
+[2025-11-21 16:50:18] [SS] [INFO] Client Request: WRITE "my
+[2025-11-21 16:50:33] [SS] [INFO] Client Request: WRITE "my
+[2025-11-21 16:50:46] [SS] [INFO] Client Request: READ "my
+[2025-11-21 16:50:46] [SS] [INFO] READ completed: "my (47 bytes sent)
+[2025-11-21 16:51:52] [SS] [INFO] WRITE completed successfully: "my (sentence 0, 2 total sentences)
+[2025-11-21 16:55:27] [SS] [INFO] Client Request: WRITE "my
+[2025-11-21 16:55:33] [SS] [INFO] Client Request: WRITE "my
+[2025-11-21 16:56:27] [SS] [INFO] WRITE completed successfully: "my (sentence 0, 2 total sentences)
+[2025-11-21 16:56:41] [SS] [INFO] WRITE completed successfully: "my (sentence 1, 2 total sentences)
+[2025-11-21 16:57:02] [SS] [INFO] Storage Server starting...
+[2025-11-21 16:57:02] [SS] [INFO] [127.0.0.1:8080] Connected to Name Server at 127.0.0.1:8080
+[2025-11-21 16:57:02] [SS] [INFO] Discovered files: krish.txt 4.txt
+[2025-11-21 16:57:02] [SS] [INFO] Sent registration to NM
+[2025-11-21 16:57:19] [SS] [INFO] Client Request: READ "my
+[2025-11-21 16:57:19] [SS] [INFO] READ completed: "my (72 bytes sent)
+[2025-11-21 17:03:48] [SS] [INFO] Client Request: UNDO "my
+[2025-11-21 17:03:48] [SS] [INFO] UNDO successful: "my
+[2025-11-21 17:03:58] [SS] [INFO] Client Request: READ "my
+[2025-11-21 17:03:58] [SS] [INFO] READ completed: "my (62 bytes sent)
+[2025-11-21 17:04:23] [SS] [INFO] Client Request: WRITE "my
+[2025-11-21 17:04:25] [SS] [INFO] Client Request: WRITE "my
+[2025-11-21 17:05:01] [SS] [INFO] WRITE completed successfully: "my (sentence 0, 2 total sentences)
+[2025-11-21 17:05:12] [SS] [INFO] Client Request: WRITE "my
+[2025-11-21 17:06:08] [SS] [INFO] WRITE completed successfully: "my (sentence 1, 2 total sentences)
+[2025-11-21 17:06:16] [SS] [INFO] WRITE completed successfully: "my (sentence 0, 3 total sentences)
+[2025-11-21 17:24:39] [SS] [INFO] Storage Server starting...
+[2025-11-21 17:24:39] [SS] [INFO] [127.0.0.1:8080] Connected to Name Server at 127.0.0.1:8080
+[2025-11-21 17:24:39] [SS] [INFO] Discovered files: file2.txt file1.txt krish.txt 4.txt stream_test.txt
+[2025-11-21 17:24:39] [SS] [INFO] Sent registration to NM
+[2025-11-21 17:25:10] [SS] [INFO] NM Request: CREATE 7.txt
+[2025-11-21 17:25:10] [SS] [INFO] File created successfully: 7.txt
+[2025-11-21 17:25:44] [SS] [INFO] Client Request: STREAM 7.txt
+[2025-11-21 17:25:45] [SS] [INFO] STREAM completed: 7.txt (10 words streamed)
+[2025-11-21 17:26:05] [SS] [INFO] Client Request: STREAM 7.txt
+[2025-11-21 17:26:06] [SS] [INFO] STREAM completed: 7.txt (10 words streamed)
+[2025-11-21 17:26:14] [SS] [INFO] Client Request: STREAM 7.txt
+[2025-11-21 17:26:15] [SS] [INFO] STREAM completed: 7.txt (10 words streamed)
+[2025-11-21 17:26:29] [SS] [INFO] Client Request: STREAM 7.txt
+[2025-11-21 17:26:30] [SS] [INFO] STREAM completed: 7.txt (10 words streamed)
+[2025-11-21 17:27:18] [SS] [INFO] NM Request: CREATE 3.sh
+[2025-11-21 17:27:18] [SS] [INFO] File created successfully: 3.sh
+[2025-11-21 17:27:28] [SS] [INFO] Client Request: WRITE 3.sh
+[2025-11-21 17:27:40] [SS] [INFO] WRITE completed successfully: 3.sh (sentence 0, 1 total sentences)
+[2025-11-21 17:28:00] [SS] [INFO] NM Request: INTERNAL_FETCH 3.sh
+[2025-11-21 17:32:40] [SS] [INFO] NM Request: CREATE qwer
+[2025-11-21 17:32:40] [SS] [INFO] File created successfully: qwer
+[2025-11-21 17:33:23] [SS] [INFO] Client Request: WRITE qwer
+[2025-11-21 17:33:38] [SS] [INFO] Client Request: WRITE qwer
+[2025-11-21 17:33:55] [SS] [INFO] WRITE completed successfully: qwer (sentence 0, 1 total sentences)
+[2025-11-21 17:34:18] [SS] [INFO] Client Request: WRITE qwer
+[2025-11-21 17:34:31] [SS] [INFO] WRITE completed successfully: qwer (sentence 0, 4 total sentences)
+[2025-11-21 17:34:35] [SS] [INFO] Client Request: WRITE qwer
+[2025-11-21 17:34:41] [SS] [INFO] Client Request: WRITE qwer
+[2025-11-21 17:34:53] [SS] [INFO] WRITE completed successfully: qwer (sentence 1, 4 total sentences)
+[2025-11-21 17:34:59] [SS] [INFO] Client Request: WRITE qwer
+[2025-11-21 17:35:08] [SS] [INFO] WRITE completed successfully: qwer (sentence 1, 4 total sentences)
+[2025-11-21 17:35:32] [SS] [INFO] WRITE completed successfully: qwer (sentence 0, 5 total sentences)
+[2025-11-21 17:35:42] [SS] [INFO] Client Request: READ qwer
+[2025-11-21 17:35:42] [SS] [INFO] READ completed: qwer (49 bytes sent)
+[2025-11-21 17:51:50] [SS] [INFO] Storage Server starting...
+[2025-11-21 17:51:50] [SS] [INFO] [127.0.0.1:8080] Connected to Name Server at 127.0.0.1:8080
+[2025-11-21 17:51:50] [SS] [INFO] Discovered files: file2.txt file1.txt krish.txt 4.txt 7.txt stream_test.txt
+[2025-11-21 17:51:50] [SS] [INFO] Sent registration to NM
+[2025-11-21 17:52:37] [SS] [INFO] NM Request: CREATE eg.txt
+[2025-11-21 17:52:37] [SS] [INFO] File created successfully: eg.txt
+[2025-11-21 17:53:16] [SS] [INFO] Client Request: WRITE eg.txt
+[2025-11-21 17:53:31] [SS] [INFO] Client Request: WRITE eg.txt
+[2025-11-21 17:54:02] [SS] [INFO] WRITE completed successfully: eg.txt (sentence 0, 1 total sentences)
+[2025-11-21 17:54:10] [SS] [INFO] Client Request: WRITE eg.txt
+[2025-11-21 17:54:51] [SS] [INFO] Client Request: WRITE eg.txt
+[2025-11-21 17:55:17] [SS] [INFO] WRITE completed successfully: eg.txt (sentence 0, 1 total sentences)
+[2025-11-21 17:55:23] [SS] [INFO] Client Request: WRITE eg.txt
+[2025-11-21 17:55:30] [SS] [INFO] Client Request: WRITE eg.txt
+[2025-11-21 17:55:38] [SS] [INFO] Client Request: READ eg.txt
+[2025-11-21 17:55:38] [SS] [INFO] READ completed: eg.txt (13 bytes sent)
+[2025-11-21 17:57:15] [SS] [INFO] WRITE completed successfully: eg.txt (sentence 0, 1 total sentences)
+[2025-11-21 17:57:31] [SS] [INFO] Client Request: WRITE eg.txt
+[2025-11-21 17:57:37] [SS] [INFO] WRITE completed successfully: eg.txt (sentence 0, 1 total sentences)
+[2025-11-21 17:59:19] [SS] [INFO] Storage Server starting...
+[2025-11-21 17:59:19] [SS] [INFO] [127.0.0.1:8080] Connected to Name Server at 127.0.0.1:8080
+[2025-11-21 17:59:19] [SS] [INFO] Discovered files: file2.txt file1.txt krish.txt 4.txt 7.txt eg.txt stream_test.txt
+[2025-11-21 17:59:19] [SS] [INFO] Sent registration to NM
+[2025-11-21 17:59:57] [SS] [INFO] NM Request: CREATE abc.txt
+[2025-11-21 17:59:57] [SS] [INFO] File created successfully: abc.txt
+[2025-11-21 18:00:03] [SS] [INFO] Client Request: WRITE abc.txt
+[2025-11-21 18:00:14] [SS] [INFO] WRITE completed successfully: abc.txt (sentence 0, 2 total sentences)
+[2025-11-21 18:00:18] [SS] [INFO] Client Request: READ abc.txt
+[2025-11-21 18:00:18] [SS] [INFO] READ completed: abc.txt (11 bytes sent)
+[2025-11-21 18:00:29] [SS] [INFO] Client Request: WRITE abc.txt
+[2025-11-21 18:00:38] [SS] [INFO] WRITE completed successfully: abc.txt (sentence 1, 3 total sentences)
+[2025-11-21 18:00:43] [SS] [INFO] Client Request: READ abc.txt
+[2025-11-21 18:00:43] [SS] [INFO] READ completed: abc.txt (19 bytes sent)
+[2025-11-21 18:13:27] [SS] [INFO] Storage Server starting...
+[2025-11-21 18:13:27] [SS] [INFO] [127.0.0.1:8080] Connected to Name Server at 127.0.0.1:8080
+[2025-11-21 18:13:27] [SS] [INFO] Discovered files: file2.txt file1.txt krish.txt abc.txt 4.txt 7.txt eg.txt stream_test.txt
+[2025-11-21 18:13:27] [SS] [INFO] Sent registration to NM
+[2025-11-21 18:14:05] [SS] [INFO] NM Request: CREATE a.txt
+[2025-11-21 18:14:05] [SS] [INFO] File created successfully: a.txt
+[2025-11-21 18:14:11] [SS] [INFO] Client Request: WRITE a.txt
+[2025-11-21 18:14:19] [SS] [INFO] WRITE completed successfully: a.txt (sentence 0, 3 total sentences)
+[2025-11-21 18:15:04] [SS] [INFO] Client Request: WRITE a.txt
+[2025-11-21 18:15:11] [SS] [INFO] Client Request: READ a.txt
+[2025-11-21 18:15:11] [SS] [INFO] READ completed: a.txt (8 bytes sent)
+[2025-11-21 18:15:27] [SS] [INFO] Client Request: WRITE a.txt
+[2025-11-21 18:15:45] [SS] [INFO] WRITE completed successfully: a.txt (sentence 0, 5 total sentences)
+[2025-11-21 18:16:03] [SS] [INFO] WRITE completed successfully: a.txt (sentence 3, 7 total sentences)
+[2025-11-21 18:16:09] [SS] [INFO] Client Request: READ a.txt
+[2025-11-21 18:16:09] [SS] [INFO] READ completed: a.txt (30 bytes sent)
+[2025-11-21 18:33:47] [SS] [INFO] Storage Server starting...
+[2025-11-21 18:33:47] [SS] [INFO] [127.0.0.1:8080] Connected to Name Server at 127.0.0.1:8080
+[2025-11-21 18:33:47] [SS] [INFO] Discovered files: stream_test.txt abc.txt file1.txt krish.txt 4.txt a.txt 7.txt file2.txt eg.txt
+[2025-11-21 18:33:47] [SS] [INFO] Sent registration to NM
+[2025-11-21 18:35:05] [SS] [INFO] NM Request: CREATE in.txt
+[2025-11-21 18:35:05] [SS] [INFO] File created successfully: in.txt
+[2025-11-21 18:42:00] [SS] [INFO] Storage Server starting...
+[2025-11-21 18:42:00] [SS] [INFO] [127.0.0.1:8080] Connected to Name Server at 127.0.0.1:8080
+[2025-11-21 18:42:00] [SS] [INFO] Discovered files: stream_test.txt in.txt abc.txt file1.txt krish.txt 4.txt a.txt 7.txt file2.txt eg.txt
+[2025-11-21 18:42:00] [SS] [INFO] Sent registration to NM
+[2025-11-21 18:51:37] [SS] [INFO] Storage Server starting...
+[2025-11-21 18:51:37] [SS] [INFO] [127.0.0.1:8080] Connected to Name Server at 127.0.0.1:8080
+[2025-11-21 18:51:37] [SS] [INFO] Discovered files: stream_test.txt in.txt abc.txt file1.txt krish.txt 4.txt a.txt 7.txt file2.txt eg.txt
+[2025-11-21 18:51:37] [SS] [INFO] Sent registration to NM
+[2025-11-21 18:52:24] [SS] [INFO] Storage Server starting...
+[2025-11-21 18:52:24] [SS] [INFO] [127.0.0.1:8080] Connected to Name Server at 127.0.0.1:8080
+[2025-11-21 18:52:24] [SS] [INFO] Discovered files: stream_test.txt in.txt abc.txt file1.txt krish.txt 4.txt a.txt 7.txt file2.txt eg.txt
+[2025-11-21 18:52:24] [SS] [INFO] Sent registration to NM
+[2025-11-21 18:53:31] [SS] [INFO] Storage Server starting...
+[2025-11-21 18:53:31] [SS] [INFO] [127.0.0.1:8080] Connected to Name Server at 127.0.0.1:8080
+[2025-11-21 18:53:31] [SS] [INFO] Discovered files: stream_test.txt in.txt abc.txt file1.txt krish.txt 4.txt a.txt 7.txt file2.txt eg.txt
+[2025-11-21 18:53:31] [SS] [INFO] Sent registration to NM
+[2025-11-21 18:53:34] [SS] [INFO] Storage Server starting...
+[2025-11-21 18:53:34] [SS] [INFO] [127.0.0.1:8080] Connected to Name Server at 127.0.0.1:8080
+[2025-11-21 18:53:34] [SS] [INFO] Discovered files: stream_test.txt in.txt abc.txt file1.txt krish.txt 4.txt a.txt 7.txt file2.txt eg.txt
+[2025-11-21 18:53:34] [SS] [INFO] Sent registration to NM
+[2025-11-21 18:54:00] [SS] [INFO] NM Request: CREATE hi.txt
+[2025-11-21 18:54:00] [SS] [INFO] File created successfully: hi.txt
+[2025-11-21 18:54:05] [SS] [INFO] NM Request: INFO hi.txt
+[2025-11-21 18:54:26] [SS] [INFO] NM Request: INFO hi.txt
+[2025-11-21 18:58:54] [SS] [INFO] NM Request: CREATE rep.txt
+[2025-11-21 18:58:54] [SS] [INFO] File created successfully: rep.txt
+[2025-11-21 18:59:01] [SS] [INFO] Client Request: WRITE rep.txt
+[2025-11-21 18:59:11] [SS] [INFO] Client Request: WRITE rep.txt
+[2025-11-21 18:59:17] [SS] [INFO] WRITE completed successfully: rep.txt (sentence 0, 1 total sentences)
+[2025-11-21 19:08:00] [SS] [INFO] Storage Server starting...
+[2025-11-21 19:08:00] [SS] [INFO] [127.0.0.1:8080] Connected to Name Server at 127.0.0.1:8080
+[2025-11-21 19:08:00] [SS] [INFO] Discovered files: stream_test.txt rep.txt in.txt abc.txt hi.txt file1.txt krish.txt 4.txt a.txt 7.txt file2.txt eg.txt
+[2025-11-21 19:08:00] [SS] [INFO] Sent registration to NM
+[2025-11-21 19:08:21] [SS] [INFO] Storage Server starting...
+[2025-11-21 19:08:21] [SS] [INFO] [127.0.0.1:8080] Connected to Name Server at 127.0.0.1:8080
+[2025-11-21 19:08:21] [SS] [INFO] Discovered files: stream_test.txt rep.txt in.txt abc.txt hi.txt file1.txt krish.txt 4.txt a.txt 7.txt file2.txt eg.txt
+[2025-11-21 19:08:21] [SS] [INFO] Sent registration to NM
+[2025-11-21 19:08:58] [SS] [INFO] NM Request: CREATE aab.txt
+[2025-11-21 19:08:58] [SS] [INFO] File created successfully: aab.txt
+[2025-11-21 19:13:23] [SS] [INFO] Storage Server starting...
+[2025-11-21 19:13:23] [SS] [INFO] [127.0.0.1:8080] Connected to Name Server at 127.0.0.1:8080
+[2025-11-21 19:13:23] [SS] [INFO] Discovered files: stream_test.txt rep.txt in.txt abc.txt hi.txt file1.txt krish.txt 4.txt a.txt 7.txt aab.txt file2.txt eg.txt
+[2025-11-21 19:13:23] [SS] [INFO] Sent registration to NM
+[2025-11-21 19:14:46] [SS] [INFO] Storage Server starting...
+[2025-11-21 19:14:46] [SS] [INFO] [127.0.0.1:8080] Connected to Name Server at 127.0.0.1:8080
+[2025-11-21 19:14:46] [SS] [INFO] Discovered files: stream_test.txt
+[2025-11-21 19:14:46] [SS] [INFO] Sent registration to NM
+[2025-11-21 19:14:57] [SS] [INFO] NM Request: CREATE a.txt
+[2025-11-21 19:14:57] [SS] [INFO] File created successfully: a.txt
+[2025-11-21 19:20:09] [SS] [INFO] Storage Server starting...
+[2025-11-21 19:20:09] [SS] [INFO] [127.0.0.1:8080] Connected to Name Server at 127.0.0.1:8080
+[2025-11-21 19:20:09] [SS] [INFO] Discovered files: stream_test.txt
+[2025-11-21 19:20:09] [SS] [INFO] Sent registration to NM
+[2025-11-21 19:20:24] [SS] [INFO] NM Request: CREATE a.txt
+[2025-11-21 19:20:24] [SS] [INFO] File created successfully: a.txt
+[2025-11-21 19:23:31] [SS] [INFO] Storage Server starting...
+[2025-11-21 19:23:31] [SS] [INFO] [127.0.0.1:8080] Connected to Name Server at 127.0.0.1:8080
+[2025-11-21 19:23:31] [SS] [INFO] Discovered files: stream_test.txt
+[2025-11-21 19:23:31] [SS] [INFO] Sent registration to NM
+[2025-11-21 19:24:02] [SS] [INFO] NM Request: CREATE a.txt
+[2025-11-21 19:24:02] [SS] [INFO] File created successfully: a.txt
+[2025-11-21 19:26:38] [SS] [INFO] Storage Server starting...
+[2025-11-21 19:26:38] [SS] [INFO] [127.0.0.1:8080] Connected to Name Server at 127.0.0.1:8080
+[2025-11-21 19:26:38] [SS] [INFO] Discovered files: stream_test.txt a.txt
+[2025-11-21 19:26:38] [SS] [INFO] Sent registration to NM
+[2025-11-21 19:27:00] [SS] [INFO] NM Request: CREATE aa.txt
+[2025-11-21 19:27:00] [SS] [INFO] File created successfully: aa.txt
+[2025-11-21 19:27:24] [SS] [INFO] NM Request: CREATE bb.txt
+[2025-11-21 19:27:24] [SS] [INFO] File created successfully: bb.txt
+[2025-11-21 19:30:29] [SS] [INFO] Storage Server starting...
+[2025-11-21 19:30:29] [SS] [INFO] [127.0.0.1:8080] Connected to Name Server at 127.0.0.1:8080
+[2025-11-21 19:30:29] [SS] [INFO] Discovered files: stream_test.txt
+[2025-11-21 19:30:29] [SS] [INFO] Sent registration to NM
+[2025-11-21 19:30:59] [SS] [INFO] NM Request: CREATE a.txt
+[2025-11-21 19:30:59] [SS] [INFO] File created successfully: a.txt
+[2025-11-21 19:32:37] [SS] [INFO] NM Request: CREATE myfile.txt
+[2025-11-21 19:32:37] [SS] [INFO] File created successfully: myfile.txt
+[2025-11-21 19:32:44] [SS] [INFO] Client Request: WRITE myfile.txt
+[2025-11-21 19:32:52] [SS] [INFO] WRITE completed successfully: myfile.txt (sentence 0, 2 total sentences)
+[2025-11-21 19:33:07] [SS] [INFO] Creating checkpoint 'v1' for file: myfile.txt
+[2025-11-21 19:33:07] [SS] [INFO] Checkpoint created: .checkpoint_myfile.txt_v1
+[2025-11-21 19:33:53] [SS] [INFO] Client Request: WRITE myfile.txt
+[2025-11-21 19:34:04] [SS] [INFO] WRITE completed successfully: myfile.txt (sentence 0, 3 total sentences)
+[2025-11-21 19:34:09] [SS] [INFO] Client Request: READ myfile.txt
+[2025-11-21 19:34:09] [SS] [INFO] READ completed: myfile.txt (24 bytes sent)
+[2025-11-21 19:34:20] [SS] [INFO] Creating checkpoint 'v2' for file: myfile.txt
+[2025-11-21 19:34:20] [SS] [INFO] Checkpoint created: .checkpoint_myfile.txt_v2
+[2025-11-21 19:34:28] [SS] [INFO] Client Request: WRITE myfile.txt
+[2025-11-21 19:34:32] [SS] [INFO] Client Request: WRITE myfile.txt
+[2025-11-21 19:34:42] [SS] [INFO] WRITE completed successfully: myfile.txt (sentence 0, 4 total sentences)
+[2025-11-21 19:35:02] [SS] [INFO] Viewing checkpoint 'v1' for file: myfile.txt
+[2025-11-21 19:35:02] [SS] [INFO] Checkpoint viewed: .checkpoint_myfile.txt_v1 (11 bytes)
+[2025-11-21 19:35:12] [SS] [INFO] Viewing checkpoint 'v2' for file: myfile.txt
+[2025-11-21 19:35:12] [SS] [INFO] Checkpoint viewed: .checkpoint_myfile.txt_v2 (24 bytes)
+[2025-11-21 19:35:22] [SS] [INFO] Reverting file 'myfile.txt' to checkpoint 'v1'
+[2025-11-21 19:35:22] [SS] [INFO] File reverted successfully: myfile.txt -> .checkpoint_myfile.txt_v1
+[2025-11-21 19:35:28] [SS] [INFO] Client Request: READ myfile.txt
+[2025-11-21 19:35:28] [SS] [INFO] READ completed: myfile.txt (11 bytes sent)
+[2025-11-21 19:35:38] [SS] [INFO] Viewing checkpoint 'v2' for file: myfile.txt
+[2025-11-21 19:35:38] [SS] [INFO] Checkpoint viewed: .checkpoint_myfile.txt_v2 (24 bytes)
+[2025-11-21 19:35:46] [SS] [INFO] Reverting file 'myfile.txt' to checkpoint 'v2'
+[2025-11-21 19:35:46] [SS] [INFO] File reverted successfully: myfile.txt -> .checkpoint_myfile.txt_v2
+[2025-11-21 19:35:51] [SS] [INFO] Client Request: READ myfile.txt
+[2025-11-21 19:35:51] [SS] [INFO] READ completed: myfile.txt (24 bytes sent)
+[2025-11-21 19:36:26] [SS] [INFO] NM Request: CREATE secret.txt
+[2025-11-21 19:36:26] [SS] [INFO] File created successfully: secret.txt
+[2025-11-21 19:36:36] [SS] [INFO] Client Request: WRITE secret.txt
+[2025-11-21 19:36:46] [SS] [INFO] WRITE completed successfully: secret.txt (sentence 0, 2 total sentences)
+[2025-11-21 19:40:45] [SS] [INFO] Storage Server starting...
+[2025-11-21 19:40:45] [SS] [INFO] [127.0.0.1:8080] Connected to Name Server at 127.0.0.1:8080
+[2025-11-21 19:40:45] [SS] [INFO] Discovered files: stream_test.txt secret.txt myfile.txt
+[2025-11-21 19:40:45] [SS] [INFO] Sent registration to NM
+[2025-11-21 19:41:02] [SS] [INFO] NM Request: CREATE s.txt
+[2025-11-21 19:41:02] [SS] [INFO] File created successfully: s.txt
+[2025-11-21 19:41:18] [SS] [INFO] Client Request: WRITE s.txt
+[2025-11-21 19:41:24] [SS] [INFO] WRITE completed successfully: s.txt (sentence 0, 2 total sentences)
+[2025-11-21 19:47:51] [SS] [INFO] Storage Server starting...
+[2025-11-21 19:47:51] [SS] [INFO] [127.0.0.1:8080] Connected to Name Server at 127.0.0.1:8080
+[2025-11-21 19:47:51] [SS] [INFO] Discovered files: stream_test.txt secret.txt s.txt myfile.txt
+[2025-11-21 19:47:51] [SS] [INFO] Sent registration to NM
+[2025-11-21 19:48:39] [SS] [INFO] Storage Server starting...
+[2025-11-21 19:48:39] [SS] [INFO] [127.0.0.1:8080] Connected to Name Server at 127.0.0.1:8080
+[2025-11-21 19:48:39] [SS] [INFO] Discovered files: stream_test.txt
+[2025-11-21 19:48:39] [SS] [INFO] Sent registration to NM
+[2025-11-21 19:49:10] [SS] [INFO] NM Request: CREATE secret.txt
+[2025-11-21 19:49:10] [SS] [INFO] File created successfully: secret.txt
+[2025-11-21 19:49:18] [SS] [INFO] Client Request: WRITE secret.txt
+[2025-11-21 19:49:25] [SS] [INFO] WRITE completed successfully: secret.txt (sentence 0, 2 total sentences)
+[2025-11-21 19:53:14] [SS] [INFO] Storage Server starting...
+[2025-11-21 19:53:14] [SS] [INFO] [127.0.0.1:8080] Connected to Name Server at 127.0.0.1:8080
+[2025-11-21 19:53:14] [SS] [INFO] Discovered files: stream_test.txt
+[2025-11-21 19:53:14] [SS] [INFO] Sent registration to NM
+[2025-11-21 19:53:24] [SS] [INFO] NM Request: CREATE secret.txt
+[2025-11-21 19:53:24] [SS] [INFO] File created successfully: secret.txt
+[2025-11-21 19:53:33] [SS] [INFO] Client Request: WRITE secret.txt
+[2025-11-21 19:53:39] [SS] [INFO] WRITE completed successfully: secret.txt (sentence 0, 2 total sentences)
+[2025-11-21 20:03:09] [SS] [INFO] Storage Server starting...
+[2025-11-21 20:03:09] [SS] [INFO] [127.0.0.1:8080] Connected to Name Server at 127.0.0.1:8080
+[2025-11-21 20:03:09] [SS] [INFO] Discovered files: stream_test.txt
+[2025-11-21 20:03:09] [SS] [INFO] Sent registration to NM
+[2025-11-21 20:03:18] [SS] [INFO] NM Request: CREATE secret.txt
+[2025-11-21 20:03:18] [SS] [INFO] File created successfully: secret.txt
+[2025-11-21 20:03:25] [SS] [INFO] Client Request: WRITE secret.txt
+[2025-11-21 20:03:33] [SS] [INFO] WRITE completed successfully: secret.txt (sentence 0, 2 total sentences)
+[2025-11-21 20:04:38] [SS] [INFO] Client Request: READ secret.txt
+[2025-11-21 20:04:38] [SS] [INFO] READ completed: secret.txt (5 bytes sent)
+[2025-11-21 20:04:47] [SS] [INFO] NM Request: CREATE s.txt
+[2025-11-21 20:04:47] [SS] [INFO] File created successfully: s.txt
+[2025-11-21 20:05:37] [SS] [INFO] Client Request: WRITE s.txt
+[2025-11-21 20:05:43] [SS] [INFO] WRITE completed successfully: s.txt (sentence 0, 2 total sentences)
+[2025-11-21 20:06:40] [SS] [INFO] Client Request: READ s.txt
+[2025-11-21 20:06:40] [SS] [INFO] READ completed: s.txt (8 bytes sent)

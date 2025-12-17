@@ -1,0 +1,1211 @@
+[2025-11-19 22:56:41] [NM] [INFO] Name Server starting...
+[2025-11-19 23:32:30] [NM] [INFO] Name Server starting...
+[2025-11-19 23:47:18] [NM] [INFO] Name Server starting...
+[2025-11-19 23:47:19] [NM] [INFO] [127.0.0.1:9001] Storage Server registered with 0 files
+[2025-11-19 23:47:19] [NM] [INFO] [127.0.0.1:9001] Registered file: file2.txt (owner: system)
+[2025-11-19 23:47:19] [NM] [INFO] [127.0.0.1:9001] Registered file: file1.txt (owner: system)
+[2025-11-19 23:47:19] [NM] [INFO] [127.0.0.1:9001] Registered file: test.txt (owner: system)
+[2025-11-19 23:47:19] [NM] [INFO] [127.0.0.1:9001] Registered file: ne1.txt (owner: system)
+[2025-11-19 23:47:55] [NM] [INFO] [aadi1] Client 'aadi1' registered successfully
+[2025-11-19 23:48:06] [NM] [INFO] [aadi1] Received command: VIEW
+[2025-11-19 23:48:08] [NM] [INFO] [aadi1] Received command: LIST
+[2025-11-19 23:48:15] [NM] [INFO] [aadi1] Received command: View -al
+[2025-11-19 23:48:43] [NM] [INFO] [aadi1] Received command: create aadi.txt
+[2025-11-19 23:48:43] [NM] [INFO] [aadi1] File created: aadi.txt (owner: aadi1)
+[2025-11-19 23:49:02] [NM] [INFO] [aadi1] Received command: write aadi.txt 0
+[2025-11-19 23:49:13] [NM] [INFO] [aadi1] Received command: WRITE aadi.txt 0
+[2025-11-19 23:49:59] [NM] [INFO] [aadi1] Received command: WRITE aadi.txt 0
+[2025-11-19 23:50:41] [NM] [INFO] [aadi1] Received command: WRITE aadi.txt 0
+[2025-11-19 23:51:08] [NM] [INFO] [aadi1] Received command: read aadi.txt
+[2025-11-19 23:51:16] [NM] [INFO] [aadi1] Received command: READ aadi.txt
+[2025-11-19 23:51:27] [NM] [INFO] [aadi1] Received command: WRITE aadi.txt 6
+[2025-11-19 23:52:09] [NM] [INFO] [aadi1] Received command: READ aadi.txt
+[2025-11-20 16:00:21] [NM] [INFO] Name Server starting...
+[2025-11-20 16:00:21] [NM] [INFO] Cache initialized: Capacity=100, Hits=0, Misses=0
+[2025-11-20 16:00:50] [NM] [INFO] [127.0.0.1:9001] Storage Server registered with 0 files
+[2025-11-20 16:00:54] [NM] [INFO] [127.0.0.1:9001] Storage Server registered with 0 files
+[2025-11-20 16:04:50] [NM] [INFO] Name Server starting...
+[2025-11-20 16:04:50] [NM] [INFO] Cache initialized: Capacity=100, Hits=0, Misses=0
+[2025-11-20 16:04:57] [NM] [INFO] [127.0.0.1:9001] Storage Server registered with 0 files
+[2025-11-20 16:05:05] [NM] [INFO] [krish] Client 'krish' registered successfully
+[2025-11-20 16:05:18] [NM] [INFO] [krish] Received command: LIST
+[2025-11-20 16:05:18] [NM] [INFO] [krish] Processing LIST command
+[2025-11-20 16:05:18] [NM] [INFO] [krish] LIST response sent: 1 users listed
+[2025-11-20 16:05:23] [NM] [INFO] [krish] Received command: VIEW -a
+[2025-11-20 16:05:23] [NM] [INFO] [krish] Processing VIEW command with flags: -a
+[2025-11-20 16:05:23] [NM] [INFO] [krish] VIEW response sent: 0 files listed (flags: -a)
+[2025-11-20 16:05:51] [NM] [INFO] [krish] Received command: CREATE project
+[2025-11-20 16:05:51] [NM] [INFO] [krish] Processing CREATE command for: project
+[2025-11-20 16:05:51] [NM] [INFO] [krish] File created: project (owner: krish)
+[2025-11-20 16:06:32] [NM] [INFO] [krish] Received command: CREATE project_plan.txt
+[2025-11-20 16:06:32] [NM] [INFO] [krish] Processing CREATE command for: project_plan.txt
+[2025-11-20 16:06:32] [NM] [INFO] [krish] File created: project_plan.txt (owner: krish)
+[2025-11-20 16:06:41] [NM] [INFO] [krish] Received command: VIEW
+[2025-11-20 16:06:41] [NM] [INFO] [krish] Processing VIEW command with flags: 
+[2025-11-20 16:06:41] [NM] [INFO] [krish] VIEW response sent: 2 files listed (flags: )
+[2025-11-20 16:06:48] [NM] [INFO] [krish] Received command: VIEW -a
+[2025-11-20 16:06:48] [NM] [INFO] [krish] Processing VIEW command with flags: -a
+[2025-11-20 16:06:48] [NM] [INFO] [krish] VIEW response sent: 2 files listed (flags: -a)
+[2025-11-20 16:07:22] [NM] [INFO] [krish] Received command: WRITE project_plan.tx0
+[2025-11-20 16:07:22] [NM] [INFO] [krish] Processing WRITE command for: project_plan.tx0
+[2025-11-20 16:07:22] [NM] [ERROR] [krish] Redirect failed: File 'project_plan.tx0' not found
+[2025-11-20 16:07:34] [NM] [INFO] [krish] Received command: WRITE project_plan.txt 0
+[2025-11-20 16:07:34] [NM] [INFO] [krish] Processing WRITE command for: project_plan.txt
+[2025-11-20 16:07:34] [NM] [INFO] [krish] Redirect successful: Command 'WRITE' for file 'project_plan.txt' redirected to SS 127.0.0.1:9001
+[2025-11-20 16:08:04] [NM] [INFO] [krish] Received command: READ project_plan.txt
+[2025-11-20 16:08:04] [NM] [INFO] [krish] Processing READ command for: project_plan.txt
+[2025-11-20 16:08:04] [NM] [INFO] [krish] Redirect successful: Command 'READ' for file 'project_plan.txt' redirected to SS 127.0.0.1:9001
+[2025-11-20 16:08:37] [NM] [INFO] [krish2] Client 'krish2' registered successfully
+[2025-11-20 16:08:52] [NM] [INFO] [krish2] Received command: READ project_plan.txt
+[2025-11-20 16:08:52] [NM] [INFO] [krish2] Processing READ command for: project_plan.txt
+[2025-11-20 16:08:52] [NM] [ERROR] [krish2] Redirect denied: User 'krish2' lacks R permission for 'project_plan.txt'
+[2025-11-20 16:09:11] [NM] [INFO] [krish] Received command: ADDACCESS -R project_pl
+[2025-11-20 16:09:11] [NM] [INFO] [krish] Processing access control command
+[2025-11-20 16:09:11] [NM] [ERROR] [krish] Access control: File not found
+[2025-11-20 16:45:33] [NM] [INFO] Name Server starting...
+[2025-11-20 16:45:33] [NM] [INFO] Cache initialized: Capacity=100, Hits=0, Misses=0
+[2025-11-20 16:45:35] [NM] [INFO] [127.0.0.1:9001] Storage Server registered with 0 files
+[2025-11-20 16:45:35] [NM] [INFO] [127.0.0.1:9001] Registered file: project_plan.txt (owner: system)
+[2025-11-20 16:45:44] [NM] [INFO] [krish] Client 'krish' registered successfully
+[2025-11-20 16:45:50] [NM] [INFO] [krish] Received command: VIEW
+[2025-11-20 16:45:50] [NM] [INFO] [krish] Processing VIEW command with flags: 
+[2025-11-20 16:45:50] [NM] [INFO] [krish] VIEW response sent: 0 files listed (flags: )
+[2025-11-20 16:46:03] [NM] [INFO] [krish2] Client 'krish2' registered successfully
+[2025-11-20 16:46:06] [NM] [INFO] [krish2] Received command: VIEW -a
+[2025-11-20 16:46:06] [NM] [INFO] [krish2] Processing VIEW command with flags: -a
+[2025-11-20 16:46:06] [NM] [INFO] [krish2] VIEW response sent: 1 files listed (flags: -a)
+[2025-11-20 16:46:19] [NM] [INFO] [krish] Received command: CREATE project_plan.txt
+[2025-11-20 16:46:19] [NM] [INFO] [krish] Processing CREATE command for: project_plan.txt
+[2025-11-20 16:46:28] [NM] [INFO] [krish] Received command: CREATE project_plann.txt
+[2025-11-20 16:46:28] [NM] [INFO] [krish] Processing CREATE command for: project_plann.txt
+[2025-11-20 16:46:28] [NM] [INFO] [krish] File created: project_plann.txt (owner: krish)
+[2025-11-20 16:46:44] [NM] [INFO] [krish] Client 'krish' disconnected
+[2025-11-20 16:46:45] [NM] [INFO] [krish2] Client 'krish2' disconnected
+[2025-11-20 16:47:00] [NM] [INFO] Name Server starting...
+[2025-11-20 16:47:00] [NM] [INFO] Cache initialized: Capacity=100, Hits=0, Misses=0
+[2025-11-20 16:47:03] [NM] [INFO] [127.0.0.1:9001] Storage Server registered with 0 files
+[2025-11-20 16:47:03] [NM] [INFO] [127.0.0.1:9001] Registered file: project_plan.txt (owner: system)
+[2025-11-20 16:47:03] [NM] [INFO] [127.0.0.1:9001] Registered file: project_plann.txt (owner: system)
+[2025-11-20 16:47:12] [NM] [INFO] [krish] Client 'krish' registered successfully
+[2025-11-20 16:47:18] [NM] [INFO] [krish2] Client 'krish2' registered successfully
+[2025-11-20 16:47:30] [NM] [INFO] [krish] Received command: VIEW -a
+[2025-11-20 16:47:30] [NM] [INFO] [krish] Processing VIEW command with flags: -a
+[2025-11-20 16:47:30] [NM] [INFO] [krish] VIEW response sent: 2 files listed (flags: -a)
+[2025-11-20 16:47:41] [NM] [INFO] [krish] Received command: VIEW -a
+[2025-11-20 16:47:41] [NM] [INFO] [krish] Processing VIEW command with flags: -a
+[2025-11-20 16:47:41] [NM] [INFO] [krish] VIEW response sent: 2 files listed (flags: -a)
+[2025-11-20 16:47:43] [NM] [INFO] [krish] Client 'krish' disconnected
+[2025-11-20 16:47:44] [NM] [INFO] [krish2] Client 'krish2' disconnected
+[2025-11-20 16:47:56] [NM] [INFO] Name Server starting...
+[2025-11-20 16:47:56] [NM] [INFO] Cache initialized: Capacity=100, Hits=0, Misses=0
+[2025-11-20 16:47:59] [NM] [INFO] [127.0.0.1:9001] Storage Server registered with 0 files
+[2025-11-20 16:48:07] [NM] [INFO] [krish1] Client 'krish1' registered successfully
+[2025-11-20 16:48:12] [NM] [INFO] [krish2] Client 'krish2' registered successfully
+[2025-11-20 16:48:26] [NM] [INFO] [krish1] Received command: CREATE project_plan.txt
+[2025-11-20 16:48:26] [NM] [INFO] [krish1] Processing CREATE command for: project_plan.txt
+[2025-11-20 16:48:26] [NM] [INFO] [krish1] File created: project_plan.txt (owner: krish1)
+[2025-11-20 16:48:33] [NM] [INFO] [krish1] Received command: WRITE project_plan.txt 0
+[2025-11-20 16:48:33] [NM] [INFO] [krish1] Processing WRITE command for: project_plan.txt
+[2025-11-20 16:48:33] [NM] [INFO] [krish1] Redirect successful: Command 'WRITE' for file 'project_plan.txt' redirected to SS 127.0.0.1:9001
+[2025-11-20 16:48:53] [NM] [INFO] [krish1] Received command: READ project_plan.txt
+[2025-11-20 16:48:53] [NM] [INFO] [krish1] Processing READ command for: project_plan.txt
+[2025-11-20 16:48:53] [NM] [INFO] [krish1] Redirect successful: Command 'READ' for file 'project_plan.txt' redirected to SS 127.0.0.1:9001
+[2025-11-20 16:49:03] [NM] [INFO] [krish2] Received command: READ project_plan.txt
+[2025-11-20 16:49:03] [NM] [INFO] [krish2] Processing READ command for: project_plan.txt
+[2025-11-20 16:49:03] [NM] [ERROR] [krish2] Redirect denied: User 'krish2' lacks R permission for 'project_plan.txt'
+[2025-11-20 16:49:11] [NM] [INFO] [krish1] Received command: ADDACCESS -R project_plan.txt KRISH2
+[2025-11-20 16:49:11] [NM] [INFO] [krish1] Processing access control command
+[2025-11-20 16:49:11] [NM] [INFO] [krish1] Access granted: krish1 -> KRISH2 (R) on file project_plan.txt
+[2025-11-20 16:49:20] [NM] [INFO] [krish2] Received command: READ project_plan.txt
+[2025-11-20 16:49:20] [NM] [INFO] [krish2] Processing READ command for: project_plan.txt
+[2025-11-20 16:49:20] [NM] [ERROR] [krish2] Redirect denied: User 'krish2' lacks R permission for 'project_plan.txt'
+[2025-11-20 16:49:30] [NM] [INFO] [krish1] Received command: ADDACCESS -R project_plan.txt krish2
+[2025-11-20 16:49:30] [NM] [INFO] [krish1] Processing access control command
+[2025-11-20 16:49:30] [NM] [INFO] [krish1] Access granted: krish1 -> krish2 (R) on file project_plan.txt
+[2025-11-20 16:49:39] [NM] [INFO] [krish2] Received command: READ project_plan.txt
+[2025-11-20 16:49:39] [NM] [INFO] [krish2] Processing READ command for: project_plan.txt
+[2025-11-20 16:49:39] [NM] [INFO] [krish2] Redirect successful: Command 'READ' for file 'project_plan.txt' redirected to SS 127.0.0.1:9001
+[2025-11-20 16:50:37] [NM] [INFO] [krish2] Received command: WRITE project_plan.txt 0
+[2025-11-20 16:50:37] [NM] [INFO] [krish2] Processing WRITE command for: project_plan.txt
+[2025-11-20 16:50:37] [NM] [ERROR] [krish2] Redirect denied: User 'krish2' lacks W permission for 'project_plan.txt'
+[2025-11-20 16:50:47] [NM] [INFO] [krish1] Received command: ADDACCESS -W project_plan.txt krish2
+[2025-11-20 16:50:47] [NM] [INFO] [krish1] Processing access control command
+[2025-11-20 16:50:47] [NM] [INFO] [krish1] Access granted: krish1 -> krish2 (W) on file project_plan.txt
+[2025-11-20 16:50:59] [NM] [INFO] [krish2] Received command: WRITE project_plan.txt 1
+[2025-11-20 16:50:59] [NM] [INFO] [krish2] Processing WRITE command for: project_plan.txt
+[2025-11-20 16:50:59] [NM] [INFO] [krish2] Redirect successful: Command 'WRITE' for file 'project_plan.txt' redirected to SS 127.0.0.1:9001
+[2025-11-20 16:51:51] [NM] [INFO] [krish1] Received command: READ project_plan.txt
+[2025-11-20 16:51:51] [NM] [INFO] [krish1] Processing READ command for: project_plan.txt
+[2025-11-20 16:51:51] [NM] [INFO] [krish1] Redirect successful: Command 'READ' for file 'project_plan.txt' redirected to SS 127.0.0.1:9001
+[2025-11-20 16:53:18] [NM] [INFO] [krish3] Client 'krish3' registered successfully
+[2025-11-20 16:53:30] [NM] [INFO] [krish1] Received command: ADDACCESS -W project_plan.txt krish3
+[2025-11-20 16:53:30] [NM] [INFO] [krish1] Processing access control command
+[2025-11-20 16:53:30] [NM] [INFO] [krish1] Access granted: krish1 -> krish3 (W) on file project_plan.txt
+[2025-11-20 16:53:39] [NM] [INFO] [krish1] Received command: WRITE project_plan.txt 0
+[2025-11-20 16:53:39] [NM] [INFO] [krish1] Processing WRITE command for: project_plan.txt
+[2025-11-20 16:53:39] [NM] [INFO] [krish1] Redirect successful: Command 'WRITE' for file 'project_plan.txt' redirected to SS 127.0.0.1:9001
+[2025-11-20 16:53:49] [NM] [INFO] [krish3] Received command: WRITE project_plan.txt 0
+[2025-11-20 16:53:49] [NM] [INFO] [krish3] Processing WRITE command for: project_plan.txt
+[2025-11-20 16:53:49] [NM] [INFO] [krish3] Redirect successful: Command 'WRITE' for file 'project_plan.txt' redirected to SS 127.0.0.1:9001
+[2025-11-20 16:53:56] [NM] [INFO] [krish3] Received command: WRITE project_plan.txt 1
+[2025-11-20 16:53:56] [NM] [INFO] [krish3] Processing WRITE command for: project_plan.txt
+[2025-11-20 16:53:56] [NM] [INFO] [krish3] Redirect successful: Command 'WRITE' for file 'project_plan.txt' redirected to SS 127.0.0.1:9001
+[2025-11-20 16:55:13] [NM] [INFO] [krish1] Received command: READ project_plan.txt
+[2025-11-20 16:55:13] [NM] [INFO] [krish1] Processing READ command for: project_plan.txt
+[2025-11-20 16:55:13] [NM] [INFO] [krish1] Redirect successful: Command 'READ' for file 'project_plan.txt' redirected to SS 127.0.0.1:9001
+[2025-11-20 16:56:02] [NM] [INFO] [krish2] Received command: UNDO project_plan.txt
+[2025-11-20 16:56:02] [NM] [INFO] [krish2] Processing UNDO command for: project_plan.txt
+[2025-11-20 16:56:02] [NM] [INFO] [krish2] Redirect successful: Command 'UNDO' for file 'project_plan.txt' redirected to SS 127.0.0.1:9001
+[2025-11-20 16:56:09] [NM] [INFO] [krish1] Received command: READ project_plan.txt
+[2025-11-20 16:56:09] [NM] [INFO] [krish1] Processing READ command for: project_plan.txt
+[2025-11-20 16:56:09] [NM] [INFO] [krish1] Redirect successful: Command 'READ' for file 'project_plan.txt' redirected to SS 127.0.0.1:9001
+[2025-11-20 16:56:22] [NM] [INFO] [krish3] Received command: STREAM project_plan.txt
+[2025-11-20 16:56:22] [NM] [INFO] [krish3] Processing STREAM command for: project_plan.txt
+[2025-11-20 16:56:22] [NM] [INFO] [krish3] Redirect successful: Command 'STREAM' for file 'project_plan.txt' redirected to SS 127.0.0.1:9001
+[2025-11-20 16:56:35] [NM] [INFO] [krish3] Received command: INFO project_plan.txt
+[2025-11-20 16:56:35] [NM] [INFO] [krish3] INFO request for file: project_plan.txt
+[2025-11-20 16:56:35] [NM] [INFO] [krish3] INFO sent for file: project_plan.txt (size: 54 bytes)
+[2025-11-20 16:57:25] [NM] [INFO] [krish1] Received command: CREATE script.sh
+[2025-11-20 16:57:25] [NM] [INFO] [krish1] Processing CREATE command for: script.sh
+[2025-11-20 16:57:25] [NM] [INFO] [krish1] File created: script.sh (owner: krish1)
+[2025-11-20 16:57:33] [NM] [INFO] [krish1] Received command: WRITE script.sh 0
+[2025-11-20 16:57:33] [NM] [INFO] [krish1] Processing WRITE command for: script.sh
+[2025-11-20 16:57:33] [NM] [INFO] [krish1] Redirect successful: Command 'WRITE' for file 'script.sh' redirected to SS 127.0.0.1:9001
+[2025-11-20 16:58:01] [NM] [INFO] [krish1] Received command: EXEC script.sh
+[2025-11-20 16:58:01] [NM] [INFO] [krish1] Processing EXEC command for: script.sh
+[2025-11-20 16:58:51] [NM] [INFO] [krish2] Received command: DELETE project_plan.txt
+[2025-11-20 16:58:51] [NM] [INFO] [krish2] Processing DELETE command for: project_plan.txt
+[2025-11-20 16:59:03] [NM] [INFO] [krish1] Received command: DELETE project_plan.t
+[2025-11-20 16:59:03] [NM] [INFO] [krish1] Processing DELETE command for: project_plan.t
+[2025-11-20 16:59:24] [NM] [INFO] [krish1] Received command: VIEW -a
+[2025-11-20 16:59:24] [NM] [INFO] [krish1] Processing VIEW command with flags: -a
+[2025-11-20 16:59:24] [NM] [INFO] [krish1] VIEW response sent: 2 files listed (flags: -a)
+[2025-11-20 16:59:44] [NM] [INFO] [krish1] Received command: DELETE project_plan.txt
+[2025-11-20 16:59:44] [NM] [INFO] [krish1] Processing DELETE command for: project_plan.txt
+[2025-11-20 16:59:44] [NM] [INFO] File removed from map and cache: project_plan.txt
+[2025-11-20 16:59:53] [NM] [INFO] [krish1] Received command: VIEW -a
+[2025-11-20 16:59:53] [NM] [INFO] [krish1] Processing VIEW command with flags: -a
+[2025-11-20 16:59:53] [NM] [INFO] [krish1] VIEW response sent: 1 files listed (flags: -a)
+[2025-11-20 17:01:02] [NM] [INFO] [krish2] Received command: CREATEFOLDER /docs/
+[2025-11-20 17:01:02] [NM] [ERROR] [krish2] Unknown command received: CREATEFOLDER
+[2025-11-20 17:31:09] [NM] [INFO] [krish1] Client 'krish1' disconnected
+[2025-11-20 17:31:09] [NM] [INFO] [krish2] Client 'krish2' disconnected
+[2025-11-20 17:31:10] [NM] [INFO] [krish3] Client 'krish3' disconnected
+[2025-11-20 17:37:38] [NM] [INFO] Name Server starting...
+[2025-11-20 17:37:38] [NM] [INFO] [10.2.12.104:8080] Name Server IP: 10.2.12.104, Port: 8080
+[2025-11-20 17:37:38] [NM] [INFO] Cache initialized: Capacity=100, Hits=0, Misses=0
+[2025-11-20 17:38:05] [NM] [INFO] [10.2.12.104:9001] Storage Server registered with 0 files
+[2025-11-20 17:38:12] [NM] [INFO] [10.2.12.104:9001] Storage Server registered with 0 files
+[2025-11-20 18:02:09] [NM] [INFO] Name Server starting...
+[2025-11-20 18:02:09] [NM] [INFO] [10.2.12.104:8080] Name Server IP: 10.2.12.104, Port: 8080
+[2025-11-20 18:02:09] [NM] [INFO] Cache initialized: Capacity=100, Hits=0, Misses=0
+[2025-11-20 18:02:13] [NM] [INFO] [10.2.12.104:9001] Storage Server registered with 0 files
+[2025-11-20 18:02:15] [NM] [INFO] [10.2.12.104:9001] Storage Server registered with 0 files
+[2025-11-20 18:02:54] [NM] [INFO] [10.2.12.104:9002] Storage Server registered with 0 files
+[2025-11-21 00:50:58] [NM] [INFO] Name Server starting...
+[2025-11-21 00:50:58] [NM] [INFO] [10.2.140.211:8080] Name Server IP: 10.2.140.211, Port: 8080
+[2025-11-21 00:50:58] [NM] [INFO] Heartbeat monitor started
+[2025-11-21 00:50:58] [NM] [INFO] Cache initialized: Capacity=100, Hits=0, Misses=0
+[2025-11-21 00:51:01] [NM] [INFO] [10.2.140.211:9001] Storage Server registered with 0 files
+[2025-11-21 00:51:13] [NM] [INFO] [aadi] New user 'aadi' registered (first connection)
+[2025-11-21 00:51:34] [NM] [INFO] [aadi] Received command: EXEC script.sh
+[2025-11-21 00:51:34] [NM] [INFO] [aadi] Processing EXEC command for: script.sh
+[2025-11-21 00:51:38] [NM] [ERROR] [10.2.140.211:9001] Storage Server 10.2.140.211:9001 marked as DEAD (no heartbeat)
+[2025-11-21 00:51:46] [NM] [INFO] [aadi] Received command: CREATE 4.txt
+[2025-11-21 00:51:46] [NM] [INFO] [aadi] Processing CREATE command for: 4.txt
+[2025-11-21 00:51:46] [NM] [INFO] [aadi] File created: 4.txt (owner: aadi)
+[2025-11-21 00:51:56] [NM] [INFO] [aadi] Client 'aadi' disconnected
+[2025-11-21 16:24:46] [NM] [INFO] Name Server starting...
+[2025-11-21 16:24:46] [NM] [INFO] [10.2.140.211:8080] Name Server IP: 10.2.140.211, Port: 8080
+[2025-11-21 16:24:46] [NM] [INFO] Heartbeat monitor started
+[2025-11-21 16:24:46] [NM] [INFO] Cache initialized: Capacity=100, Hits=0, Misses=0
+[2025-11-21 16:24:55] [NM] [INFO] [10.2.140.211:9001] Storage Server registered with 0 files
+[2025-11-21 16:24:55] [NM] [INFO] [10.2.140.211:9001] Registered file: 4.txt (owner: system)
+[2025-11-21 16:25:04] [NM] [INFO] [krish] New user 'krish' registered (first connection)
+[2025-11-21 16:25:10] [NM] [INFO] [krish] Received command: view
+[2025-11-21 16:25:10] [NM] [INFO] [krish] Processing VIEW command with flags: 
+[2025-11-21 16:25:10] [NM] [INFO] [krish] VIEW response sent: 0 files listed (flags: )
+[2025-11-21 16:25:16] [NM] [INFO] [krish] Received command: view -al
+[2025-11-21 16:25:16] [NM] [INFO] [krish] Processing VIEW command with flags: -al
+[2025-11-21 16:25:16] [NM] [INFO] [krish] VIEW response sent: 1 files listed (flags: -al)
+[2025-11-21 16:25:26] [NM] [ERROR] [10.2.140.211:9001] Storage Server 10.2.140.211:9001 marked as DEAD (no heartbeat)
+[2025-11-21 16:25:50] [NM] [INFO] [krish] Received command: view -x
+[2025-11-21 16:25:50] [NM] [INFO] [krish] Processing VIEW command with flags: -x
+[2025-11-21 16:25:50] [NM] [INFO] [krish] VIEW response sent: 0 files listed (flags: -x)
+[2025-11-21 16:26:37] [NM] [INFO] [krish] Received command: CREATE "my file"
+[2025-11-21 16:26:37] [NM] [INFO] [krish] Processing CREATE command for: "my
+[2025-11-21 16:26:37] [NM] [INFO] [krish] File created: "my (owner: krish)
+[2025-11-21 16:26:41] [NM] [INFO] [krish] Received command: view
+[2025-11-21 16:26:41] [NM] [INFO] [krish] Processing VIEW command with flags: 
+[2025-11-21 16:26:41] [NM] [INFO] [krish] VIEW response sent: 1 files listed (flags: )
+[2025-11-21 16:28:08] [NM] [INFO] [krish] Received command: write "my 0
+[2025-11-21 16:28:08] [NM] [INFO] [krish] Processing WRITE command for: "my
+[2025-11-21 16:28:08] [NM] [INFO] [krish] Redirect successful: Command 'write' for file '"my' redirected to SS 10.2.140.211:9001
+[2025-11-21 16:28:18] [NM] [INFO] [krish] Received command: WRITE "my 0
+[2025-11-21 16:28:18] [NM] [INFO] [krish] Processing WRITE command for: "my
+[2025-11-21 16:28:18] [NM] [INFO] [krish] Redirect successful: Command 'WRITE' for file '"my' redirected to SS 10.2.140.211:9001
+[2025-11-21 16:29:31] [NM] [INFO] [krish] Received command: READ "my
+[2025-11-21 16:29:31] [NM] [INFO] [krish] Processing READ command for: "my
+[2025-11-21 16:29:31] [NM] [INFO] [krish] Redirect successful: Command 'READ' for file '"my' redirected to SS 10.2.140.211:9001
+[2025-11-21 16:31:01] [NM] [INFO] [krish] Received command: STREAM "my
+[2025-11-21 16:31:01] [NM] [INFO] [krish] Processing STREAM command for: "my
+[2025-11-21 16:31:01] [NM] [INFO] [krish] Redirect successful: Command 'STREAM' for file '"my' redirected to SS 10.2.140.211:9001
+[2025-11-21 16:31:25] [NM] [INFO] [krish] Received command: STREAM "my
+[2025-11-21 16:31:25] [NM] [INFO] [krish] Processing STREAM command for: "my
+[2025-11-21 16:31:25] [NM] [INFO] [krish] Redirect successful: Command 'STREAM' for file '"my' redirected to SS 10.2.140.211:9001
+[2025-11-21 16:33:14] [NM] [INFO] [krish] User 'krish' logged in (returning user)
+[2025-11-21 16:33:27] [NM] [INFO] [krish] Received command: view
+[2025-11-21 16:33:27] [NM] [INFO] [krish] Processing VIEW command with flags: 
+[2025-11-21 16:33:27] [NM] [INFO] [krish] VIEW response sent: 1 files listed (flags: )
+[2025-11-21 16:33:36] [NM] [INFO] [krish] Received command: view -al
+[2025-11-21 16:33:36] [NM] [INFO] [krish] Processing VIEW command with flags: -al
+[2025-11-21 16:33:36] [NM] [INFO] [krish] VIEW response sent: 2 files listed (flags: -al)
+[2025-11-21 16:33:48] [NM] [INFO] [krish] Received command: LIST
+[2025-11-21 16:33:48] [NM] [INFO] [krish] Processing LIST command
+[2025-11-21 16:33:48] [NM] [INFO] [krish] LIST response sent: 1 users listed
+[2025-11-21 16:34:07] [NM] [INFO] [krish] Received command: CREATE krish.txt 
+[2025-11-21 16:34:07] [NM] [INFO] [krish] Processing CREATE command for: krish.txt
+[2025-11-21 16:34:07] [NM] [INFO] [krish] File created: krish.txt (owner: krish)
+[2025-11-21 16:34:14] [NM] [INFO] [krish] Received command: VIEW 
+[2025-11-21 16:34:14] [NM] [INFO] [krish] Processing VIEW command with flags: 
+[2025-11-21 16:34:14] [NM] [INFO] [krish] VIEW response sent: 2 files listed (flags: )
+[2025-11-21 16:35:49] [NM] [INFO] [krish] Received command: EXEC script.sh
+[2025-11-21 16:35:49] [NM] [INFO] [krish] Processing EXEC command for: script.sh
+[2025-11-21 16:36:16] [NM] [INFO] [krish] Received command: VIEW -al
+[2025-11-21 16:36:16] [NM] [INFO] [krish] Processing VIEW command with flags: -al
+[2025-11-21 16:36:16] [NM] [INFO] [krish] VIEW response sent: 3 files listed (flags: -al)
+[2025-11-21 16:36:28] [NM] [INFO] [krish] Received command: READ 4.txt
+[2025-11-21 16:36:28] [NM] [INFO] [krish] Processing READ command for: 4.txt
+[2025-11-21 16:36:28] [NM] [ERROR] [krish] Redirect denied: User 'krish' lacks R permission for '4.txt'
+[2025-11-21 16:36:34] [NM] [INFO] [krish] Received command: CREATE script.sh
+[2025-11-21 16:36:34] [NM] [INFO] [krish] Processing CREATE command for: script.sh
+[2025-11-21 16:36:34] [NM] [INFO] [krish] File created: script.sh (owner: krish)
+[2025-11-21 16:37:16] [NM] [INFO] [krish] Received command: READ script.sh
+[2025-11-21 16:37:16] [NM] [INFO] [krish] Processing READ command for: script.sh
+[2025-11-21 16:37:16] [NM] [INFO] [krish] Redirect successful: Command 'READ' for file 'script.sh' redirected to SS 10.2.140.211:9001
+[2025-11-21 16:37:30] [NM] [INFO] [krish] Received command: EXEC script.sh
+[2025-11-21 16:37:30] [NM] [INFO] [krish] Processing EXEC command for: script.sh
+[2025-11-21 16:37:58] [NM] [INFO] [krish] Received command: EXEC test_all_features.sh
+[2025-11-21 16:37:58] [NM] [INFO] [krish] Processing EXEC command for: test_all_features.sh
+[2025-11-21 16:39:01] [NM] [INFO] [krish] Received command: CREATE tes.sh
+[2025-11-21 16:39:01] [NM] [INFO] [krish] Processing CREATE command for: tes.sh
+[2025-11-21 16:39:01] [NM] [INFO] [krish] File created: tes.sh (owner: krish)
+[2025-11-21 16:39:36] [NM] [INFO] [krish] Received command: view -al
+[2025-11-21 16:39:36] [NM] [INFO] [krish] Processing VIEW command with flags: -al
+[2025-11-21 16:39:36] [NM] [INFO] [krish] VIEW response sent: 5 files listed (flags: -al)
+[2025-11-21 16:39:48] [NM] [INFO] [krish] Received command: view -al
+[2025-11-21 16:39:48] [NM] [INFO] [krish] Processing VIEW command with flags: -al
+[2025-11-21 16:39:48] [NM] [INFO] [krish] VIEW response sent: 5 files listed (flags: -al)
+[2025-11-21 16:42:00] [NM] [INFO] [aadi] New user 'aadi' registered (first connection)
+[2025-11-21 16:42:28] [NM] [INFO] [aadi] Received command: list
+[2025-11-21 16:42:28] [NM] [INFO] [aadi] Processing LIST command
+[2025-11-21 16:42:28] [NM] [INFO] [aadi] LIST response sent: 2 users listed
+[2025-11-21 16:43:03] [NM] [INFO] [aadi] Received command: view -a
+[2025-11-21 16:43:03] [NM] [INFO] [aadi] Processing VIEW command with flags: -a
+[2025-11-21 16:43:03] [NM] [INFO] [aadi] VIEW response sent: 5 files listed (flags: -a)
+[2025-11-21 16:43:20] [NM] [INFO] [aadi] Received command: READ "my
+[2025-11-21 16:43:20] [NM] [INFO] [aadi] Processing READ command for: "my
+[2025-11-21 16:43:20] [NM] [ERROR] [aadi] Redirect denied: User 'aadi' lacks R permission for '"my'
+[2025-11-21 16:44:15] [NM] [INFO] [krish] Received command: ADDACCESS -R "my aadi
+[2025-11-21 16:44:15] [NM] [INFO] [krish] Processing access control command
+[2025-11-21 16:44:15] [NM] [INFO] [krish] Access granted: krish -> aadi (R) on file "my
+[2025-11-21 16:44:27] [NM] [INFO] [krish] Received command: ADDACCESS -R "my aadi
+[2025-11-21 16:44:27] [NM] [INFO] [krish] Processing access control command
+[2025-11-21 16:44:27] [NM] [INFO] [krish] Access granted: krish -> aadi (R) on file "my
+[2025-11-21 16:44:51] [NM] [INFO] [krish] Received command: WRITE "my 0
+[2025-11-21 16:44:51] [NM] [INFO] [krish] Processing WRITE command for: "my
+[2025-11-21 16:44:51] [NM] [INFO] [krish] Redirect successful: Command 'WRITE' for file '"my' redirected to SS 10.2.140.211:9001
+[2025-11-21 16:45:02] [NM] [INFO] [aadi] Received command: READ "my
+[2025-11-21 16:45:02] [NM] [INFO] [aadi] Processing READ command for: "my
+[2025-11-21 16:45:02] [NM] [INFO] [aadi] Redirect successful: Command 'READ' for file '"my' redirected to SS 10.2.140.211:9001
+[2025-11-21 16:45:38] [NM] [INFO] [aadi] Received command: READ "MY
+[2025-11-21 16:45:38] [NM] [INFO] [aadi] Processing READ command for: "MY
+[2025-11-21 16:45:38] [NM] [ERROR] [aadi] Redirect failed: File '"MY' not found
+[2025-11-21 16:45:47] [NM] [INFO] [aadi] Received command: READ "my
+[2025-11-21 16:45:47] [NM] [INFO] [aadi] Processing READ command for: "my
+[2025-11-21 16:45:47] [NM] [INFO] [aadi] Redirect successful: Command 'READ' for file '"my' redirected to SS 10.2.140.211:9001
+[2025-11-21 16:48:35] [NM] [INFO] [krish] Received command: ADDACCESS -W "my aadi9
+[2025-11-21 16:48:35] [NM] [INFO] [krish] Processing access control command
+[2025-11-21 16:48:35] [NM] [INFO] [krish] Access granted: krish -> aadi9 (W) on file "my
+[2025-11-21 16:48:49] [NM] [INFO] [krish] Received command: ADDACCESS -W "my aadi
+[2025-11-21 16:48:49] [NM] [INFO] [krish] Processing access control command
+[2025-11-21 16:48:49] [NM] [INFO] [krish] Access granted: krish -> aadi (W) on file "my
+[2025-11-21 16:49:08] [NM] [INFO] [aadi9] New user 'aadi9' registered (first connection)
+[2025-11-21 16:49:16] [NM] [INFO] [aadi9] Received command: view
+[2025-11-21 16:49:16] [NM] [INFO] [aadi9] Processing VIEW command with flags: 
+[2025-11-21 16:49:16] [NM] [INFO] [aadi9] VIEW response sent: 1 files listed (flags: )
+[2025-11-21 16:50:18] [NM] [INFO] [aadi9] Received command: WRITE "my 0
+[2025-11-21 16:50:18] [NM] [INFO] [aadi9] Processing WRITE command for: "my
+[2025-11-21 16:50:18] [NM] [INFO] [aadi9] Redirect successful: Command 'WRITE' for file '"my' redirected to SS 10.2.140.211:9001
+[2025-11-21 16:50:33] [NM] [INFO] [krish] Received command: WRITE "my 0
+[2025-11-21 16:50:33] [NM] [INFO] [krish] Processing WRITE command for: "my
+[2025-11-21 16:50:33] [NM] [INFO] [krish] Redirect successful: Command 'WRITE' for file '"my' redirected to SS 10.2.140.211:9001
+[2025-11-21 16:50:46] [NM] [INFO] [krish] Received command: READ "my 
+[2025-11-21 16:50:46] [NM] [INFO] [krish] Processing READ command for: "my
+[2025-11-21 16:50:46] [NM] [INFO] [krish] Redirect successful: Command 'READ' for file '"my' redirected to SS 10.2.140.211:9001
+[2025-11-21 16:51:05] [NM] [INFO] [krish] Client 'krish' disconnected
+[2025-11-21 16:51:05] [NM] [INFO] [aadi9] Client 'aadi9' disconnected
+[2025-11-21 16:51:23] [NM] [INFO] [aadi] Received command: view
+[2025-11-21 16:51:23] [NM] [INFO] [aadi] Processing VIEW command with flags: 
+[2025-11-21 16:51:23] [NM] [INFO] [aadi] VIEW response sent: 1 files listed (flags: )
+[2025-11-21 16:51:26] [NM] [INFO] [aadi] Received command: list
+[2025-11-21 16:51:26] [NM] [INFO] [aadi] Processing LIST command
+[2025-11-21 16:51:26] [NM] [INFO] [aadi] LIST response sent: 3 users listed
+[2025-11-21 16:53:48] [NM] [INFO] [aadi] Received command: list
+[2025-11-21 16:53:48] [NM] [INFO] [aadi] Processing LIST command
+[2025-11-21 16:53:48] [NM] [INFO] [aadi] LIST response sent: 3 users listed
+[2025-11-21 16:55:27] [NM] [INFO] [krish] Received command: WRITE "my 0
+[2025-11-21 16:55:27] [NM] [INFO] [krish] Processing WRITE command for: "my
+[2025-11-21 16:55:27] [NM] [INFO] [krish] Redirect successful: Command 'WRITE' for file '"my' redirected to SS 10.2.140.211:9001
+[2025-11-21 16:55:33] [NM] [INFO] [aadi] Received command: WRITE "my 1
+[2025-11-21 16:55:33] [NM] [INFO] [aadi] Processing WRITE command for: "my
+[2025-11-21 16:55:33] [NM] [INFO] [aadi] Redirect successful: Command 'WRITE' for file '"my' redirected to SS 10.2.140.211:9001
+[2025-11-21 16:56:50] [NM] [INFO] [aadi] Received command: READ "my
+[2025-11-21 16:56:50] [NM] [INFO] [aadi] Processing READ command for: "my
+[2025-11-21 16:56:50] [NM] [INFO] [aadi] Redirect successful: Command 'READ' for file '"my' redirected to SS 10.2.140.211:9001
+[2025-11-21 16:57:02] [NM] [INFO] [10.2.140.211:9001] Storage Server registered with 0 files
+[2025-11-21 16:57:02] [NM] [INFO] [10.2.140.211:9001] Registered file: krish.txt (owner: system)
+[2025-11-21 16:57:02] [NM] [INFO] [10.2.140.211:9001] Registered file: 4.txt (owner: system)
+[2025-11-21 16:57:19] [NM] [INFO] [aadi] Received command: READ "my
+[2025-11-21 16:57:19] [NM] [INFO] [aadi] Processing READ command for: "my
+[2025-11-21 16:57:19] [NM] [INFO] [aadi] Redirect successful: Command 'READ' for file '"my' redirected to SS 10.2.140.211:9001
+[2025-11-21 16:57:36] [NM] [ERROR] [10.2.140.211:9001] Storage Server 10.2.140.211:9001 marked as DEAD (no heartbeat)
+[2025-11-21 17:03:48] [NM] [INFO] [aadi] Received command: UNDO "my
+[2025-11-21 17:03:48] [NM] [INFO] [aadi] Processing UNDO command for: "my
+[2025-11-21 17:03:48] [NM] [INFO] [aadi] Redirect successful: Command 'UNDO' for file '"my' redirected to SS 10.2.140.211:9001
+[2025-11-21 17:03:58] [NM] [INFO] [aadi] Received command: READ "my
+[2025-11-21 17:03:58] [NM] [INFO] [aadi] Processing READ command for: "my
+[2025-11-21 17:03:58] [NM] [INFO] [aadi] Redirect successful: Command 'READ' for file '"my' redirected to SS 10.2.140.211:9001
+[2025-11-21 17:04:23] [NM] [INFO] [krish] Received command: WRITE "my 0
+[2025-11-21 17:04:23] [NM] [INFO] [krish] Processing WRITE command for: "my
+[2025-11-21 17:04:23] [NM] [INFO] [krish] Redirect successful: Command 'WRITE' for file '"my' redirected to SS 10.2.140.211:9001
+[2025-11-21 17:04:25] [NM] [INFO] [aadi] Received command: WRITE "my 1
+[2025-11-21 17:04:25] [NM] [INFO] [aadi] Processing WRITE command for: "my
+[2025-11-21 17:04:25] [NM] [INFO] [aadi] Redirect successful: Command 'WRITE' for file '"my' redirected to SS 10.2.140.211:9001
+[2025-11-21 17:05:12] [NM] [INFO] [krish] Received command: WRITE "my 0
+[2025-11-21 17:05:12] [NM] [INFO] [krish] Processing WRITE command for: "my
+[2025-11-21 17:05:12] [NM] [INFO] [krish] Redirect successful: Command 'WRITE' for file '"my' redirected to SS 10.2.140.211:9001
+[2025-11-21 17:08:28] [NM] [INFO] [krish] Received command: CREATEFOLDER new
+[2025-11-21 17:08:28] [NM] [INFO] [krish] Folder created: new
+[2025-11-21 17:08:42] [NM] [INFO] [krish] Received command: view
+[2025-11-21 17:08:42] [NM] [INFO] [krish] Processing VIEW command with flags: 
+[2025-11-21 17:08:42] [NM] [INFO] [krish] VIEW response sent: 5 files listed (flags: )
+[2025-11-21 17:08:51] [NM] [INFO] [krish] Received command: READ new
+[2025-11-21 17:08:51] [NM] [INFO] [krish] Processing READ command for: new
+[2025-11-21 17:24:36] [NM] [INFO] Name Server starting...
+[2025-11-21 17:24:36] [NM] [INFO] [10.2.140.211:8080] Name Server IP: 10.2.140.211, Port: 8080
+[2025-11-21 17:24:36] [NM] [INFO] Heartbeat monitor started
+[2025-11-21 17:24:36] [NM] [INFO] Cache initialized: Capacity=100, Hits=0, Misses=0
+[2025-11-21 17:24:39] [NM] [INFO] [10.2.140.211:9001] Storage Server registered with 0 files
+[2025-11-21 17:24:39] [NM] [INFO] [10.2.140.211:9001] Registered file: file2.txt (owner: system)
+[2025-11-21 17:24:39] [NM] [INFO] [10.2.140.211:9001] Registered file: file1.txt (owner: system)
+[2025-11-21 17:24:39] [NM] [INFO] [10.2.140.211:9001] Registered file: krish.txt (owner: system)
+[2025-11-21 17:24:39] [NM] [INFO] [10.2.140.211:9001] Registered file: 4.txt (owner: system)
+[2025-11-21 17:24:39] [NM] [INFO] [10.2.140.211:9001] Registered file: stream_test.txt (owner: system)
+[2025-11-21 17:24:55] [NM] [INFO] [aadi] New user 'aadi' registered (first connection)
+[2025-11-21 17:25:01] [NM] [INFO] [aadi] Received command: VIEW -l
+[2025-11-21 17:25:01] [NM] [INFO] [aadi] Processing VIEW command with flags: -l
+[2025-11-21 17:25:01] [NM] [INFO] [aadi] VIEW response sent: 0 files listed (flags: -l)
+[2025-11-21 17:25:10] [NM] [INFO] [aadi] Received command: CREATE 7.txt
+[2025-11-21 17:25:10] [NM] [INFO] [aadi] Processing CREATE command for: 7.txt
+[2025-11-21 17:25:10] [NM] [INFO] [aadi] File created: 7.txt (owner: aadi)
+[2025-11-21 17:25:16] [NM] [ERROR] [10.2.140.211:9001] Storage Server 10.2.140.211:9001 marked as DEAD (no heartbeat)
+[2025-11-21 17:25:44] [NM] [INFO] [aadi] Received command: STREAM 7.txt
+[2025-11-21 17:25:44] [NM] [INFO] [aadi] Processing STREAM command for: 7.txt
+[2025-11-21 17:25:44] [NM] [INFO] [aadi] Redirect successful: Command 'STREAM' for file '7.txt' redirected to SS 10.2.140.211:9001
+[2025-11-21 17:26:05] [NM] [INFO] [aadi] Received command: STREAM 7.txt
+[2025-11-21 17:26:05] [NM] [INFO] [aadi] Processing STREAM command for: 7.txt
+[2025-11-21 17:26:05] [NM] [INFO] [aadi] Redirect successful: Command 'STREAM' for file '7.txt' redirected to SS 10.2.140.211:9001
+[2025-11-21 17:26:14] [NM] [INFO] [aadi] Received command: STREAM 7.txt
+[2025-11-21 17:26:14] [NM] [INFO] [aadi] Processing STREAM command for: 7.txt
+[2025-11-21 17:26:14] [NM] [INFO] [aadi] Redirect successful: Command 'STREAM' for file '7.txt' redirected to SS 10.2.140.211:9001
+[2025-11-21 17:26:29] [NM] [INFO] [aadi] Received command: STREAM 7.txt
+[2025-11-21 17:26:29] [NM] [INFO] [aadi] Processing STREAM command for: 7.txt
+[2025-11-21 17:26:29] [NM] [INFO] [aadi] Redirect successful: Command 'STREAM' for file '7.txt' redirected to SS 10.2.140.211:9001
+[2025-11-21 17:27:18] [NM] [INFO] [aadi] Received command: CREATE 3.sh
+[2025-11-21 17:27:18] [NM] [INFO] [aadi] Processing CREATE command for: 3.sh
+[2025-11-21 17:27:18] [NM] [INFO] [aadi] File created: 3.sh (owner: aadi)
+[2025-11-21 17:27:28] [NM] [INFO] [aadi] Received command: WRITE 3.sh 0
+[2025-11-21 17:27:28] [NM] [INFO] [aadi] Processing WRITE command for: 3.sh
+[2025-11-21 17:27:28] [NM] [INFO] [aadi] Redirect successful: Command 'WRITE' for file '3.sh' redirected to SS 10.2.140.211:9001
+[2025-11-21 17:28:00] [NM] [INFO] [aadi] Received command: EXEC 3.sh
+[2025-11-21 17:28:00] [NM] [INFO] [aadi] Processing EXEC command for: 3.sh
+[2025-11-21 17:28:33] [NM] [INFO] [aadi] Received command: READ 3.sh
+[2025-11-21 17:28:33] [NM] [INFO] [aadi] Processing READ command for: 3.sh
+[2025-11-21 17:28:33] [NM] [INFO] [aadi] Redirect successful: Command 'READ' for file '3.sh' redirected to SS 10.2.140.211:9001
+[2025-11-21 17:31:34] [NM] [INFO] [aadi] Client 'aadi' disconnected
+[2025-11-21 17:31:57] [NM] [INFO] [krish] New user 'krish' registered (first connection)
+[2025-11-21 17:32:25] [NM] [INFO] [aadi] User 'aadi' logged in (returning user)
+[2025-11-21 17:32:31] [NM] [INFO] [aadi] Received command: CREATE 3.sh
+[2025-11-21 17:32:31] [NM] [INFO] [aadi] Processing CREATE command for: 3.sh
+[2025-11-21 17:32:40] [NM] [INFO] [aadi] Received command: CREATE qwer
+[2025-11-21 17:32:40] [NM] [INFO] [aadi] Processing CREATE command for: qwer
+[2025-11-21 17:32:40] [NM] [INFO] [aadi] File created: qwer (owner: aadi)
+[2025-11-21 17:33:04] [NM] [INFO] [aadi] Received command: ADDACCESS -W qwer krish
+[2025-11-21 17:33:04] [NM] [INFO] [aadi] Processing access control command
+[2025-11-21 17:33:04] [NM] [INFO] [aadi] Access granted: aadi -> krish (W) on file qwer
+[2025-11-21 17:33:23] [NM] [INFO] [aadi] Received command: WRITE qwer 0
+[2025-11-21 17:33:23] [NM] [INFO] [aadi] Processing WRITE command for: qwer
+[2025-11-21 17:33:23] [NM] [INFO] [aadi] Redirect successful: Command 'WRITE' for file 'qwer' redirected to SS 10.2.140.211:9001
+[2025-11-21 17:33:38] [NM] [INFO] [krish] Received command: WRITE qwer 1
+[2025-11-21 17:33:38] [NM] [INFO] [krish] Processing WRITE command for: qwer
+[2025-11-21 17:33:38] [NM] [INFO] [krish] Redirect successful: Command 'WRITE' for file 'qwer' redirected to SS 10.2.140.211:9001
+[2025-11-21 17:34:10] [NM] [INFO] [aadi] Received command: 0 KSJFDVFHB ? ldkfjvn. ksjfdvnb ! wkjrfrb kjbv 
+[2025-11-21 17:34:10] [NM] [ERROR] [aadi] Unknown command received: 0
+[2025-11-21 17:34:18] [NM] [INFO] [aadi] Received command: WRITE qwer 0
+[2025-11-21 17:34:18] [NM] [INFO] [aadi] Processing WRITE command for: qwer
+[2025-11-21 17:34:18] [NM] [INFO] [aadi] Redirect successful: Command 'WRITE' for file 'qwer' redirected to SS 10.2.140.211:9001
+[2025-11-21 17:34:35] [NM] [INFO] [aadi] Received command: WRITE qwer 0
+[2025-11-21 17:34:35] [NM] [INFO] [aadi] Processing WRITE command for: qwer
+[2025-11-21 17:34:35] [NM] [INFO] [aadi] Redirect successful: Command 'WRITE' for file 'qwer' redirected to SS 10.2.140.211:9001
+[2025-11-21 17:34:41] [NM] [INFO] [krish] Received command: WRITE qwer 1
+[2025-11-21 17:34:41] [NM] [INFO] [krish] Processing WRITE command for: qwer
+[2025-11-21 17:34:41] [NM] [INFO] [krish] Redirect successful: Command 'WRITE' for file 'qwer' redirected to SS 10.2.140.211:9001
+[2025-11-21 17:34:59] [NM] [INFO] [krish] Received command: WRITE qwer 1
+[2025-11-21 17:34:59] [NM] [INFO] [krish] Processing WRITE command for: qwer
+[2025-11-21 17:34:59] [NM] [INFO] [krish] Redirect successful: Command 'WRITE' for file 'qwer' redirected to SS 10.2.140.211:9001
+[2025-11-21 17:35:42] [NM] [INFO] [krish] Received command: READ qwer
+[2025-11-21 17:35:42] [NM] [INFO] [krish] Processing READ command for: qwer
+[2025-11-21 17:35:42] [NM] [INFO] [krish] Redirect successful: Command 'READ' for file 'qwer' redirected to SS 10.2.140.211:9001
+[2025-11-21 17:38:24] [NM] [INFO] [aadi] Client 'aadi' disconnected
+[2025-11-21 17:51:40] [NM] [INFO] Name Server starting...
+[2025-11-21 17:51:40] [NM] [INFO] [10.2.140.211:8080] Name Server IP: 10.2.140.211, Port: 8080
+[2025-11-21 17:51:40] [NM] [INFO] Heartbeat monitor started
+[2025-11-21 17:51:40] [NM] [INFO] Cache initialized: Capacity=100, Hits=0, Misses=0
+[2025-11-21 17:51:50] [NM] [INFO] [10.2.140.211:9001] Storage Server registered with 0 files
+[2025-11-21 17:51:50] [NM] [INFO] [10.2.140.211:9001] Registered file: file2.txt (owner: system)
+[2025-11-21 17:51:50] [NM] [INFO] [10.2.140.211:9001] Registered file: file1.txt (owner: system)
+[2025-11-21 17:51:50] [NM] [INFO] [10.2.140.211:9001] Registered file: krish.txt (owner: system)
+[2025-11-21 17:51:50] [NM] [INFO] [10.2.140.211:9001] Registered file: 4.txt (owner: system)
+[2025-11-21 17:51:50] [NM] [INFO] [10.2.140.211:9001] Registered file: 7.txt (owner: system)
+[2025-11-21 17:51:50] [NM] [INFO] [10.2.140.211:9001] Registered file: stream_test.txt (owner: system)
+[2025-11-21 17:52:10] [NM] [INFO] [aadi] New user 'aadi' registered (first connection)
+[2025-11-21 17:52:14] [NM] [INFO] [krish] New user 'krish' registered (first connection)
+[2025-11-21 17:52:16] [NM] [INFO] [krish] Received command: VIEW
+[2025-11-21 17:52:16] [NM] [INFO] [krish] Processing VIEW command with flags: 
+[2025-11-21 17:52:16] [NM] [INFO] [krish] VIEW response sent: 0 files listed (flags: )
+[2025-11-21 17:52:20] [NM] [INFO] [aadi] Received command: VIEW
+[2025-11-21 17:52:20] [NM] [INFO] [aadi] Processing VIEW command with flags: 
+[2025-11-21 17:52:20] [NM] [INFO] [aadi] VIEW response sent: 0 files listed (flags: )
+[2025-11-21 17:52:30] [NM] [ERROR] [10.2.140.211:9001] Storage Server 10.2.140.211:9001 marked as DEAD (no heartbeat)
+[2025-11-21 17:52:37] [NM] [INFO] [aadi] Received command: CREATE eg.txt
+[2025-11-21 17:52:37] [NM] [INFO] [aadi] Processing CREATE command for: eg.txt
+[2025-11-21 17:52:37] [NM] [INFO] [aadi] File created: eg.txt (owner: aadi)
+[2025-11-21 17:52:51] [NM] [INFO] [aadi] Received command: ADDACCESS -W eg.txt krish
+[2025-11-21 17:52:51] [NM] [INFO] [aadi] Processing access control command
+[2025-11-21 17:52:51] [NM] [INFO] [aadi] Access granted: aadi -> krish (W) on file eg.txt
+[2025-11-21 17:52:56] [NM] [INFO] [krish] Received command: LIST
+[2025-11-21 17:52:56] [NM] [INFO] [krish] Processing LIST command
+[2025-11-21 17:52:56] [NM] [INFO] [krish] LIST response sent: 2 users listed
+[2025-11-21 17:52:59] [NM] [INFO] [krish] Received command: VIEW
+[2025-11-21 17:52:59] [NM] [INFO] [krish] Processing VIEW command with flags: 
+[2025-11-21 17:52:59] [NM] [INFO] [krish] VIEW response sent: 1 files listed (flags: )
+[2025-11-21 17:53:16] [NM] [INFO] [aadi] Received command: WRITE eg.txt 0
+[2025-11-21 17:53:16] [NM] [INFO] [aadi] Processing WRITE command for: eg.txt
+[2025-11-21 17:53:16] [NM] [INFO] [aadi] Redirect successful: Command 'WRITE' for file 'eg.txt' redirected to SS 10.2.140.211:9001
+[2025-11-21 17:53:31] [NM] [INFO] [krish] Received command: WRITE eg.txt 1
+[2025-11-21 17:53:31] [NM] [INFO] [krish] Processing WRITE command for: eg.txt
+[2025-11-21 17:53:31] [NM] [INFO] [krish] Redirect successful: Command 'WRITE' for file 'eg.txt' redirected to SS 10.2.140.211:9001
+[2025-11-21 17:54:10] [NM] [INFO] [aadi] Received command: WRITE eg.txt 1
+[2025-11-21 17:54:10] [NM] [INFO] [aadi] Processing WRITE command for: eg.txt
+[2025-11-21 17:54:10] [NM] [INFO] [aadi] Redirect successful: Command 'WRITE' for file 'eg.txt' redirected to SS 10.2.140.211:9001
+[2025-11-21 17:54:51] [NM] [INFO] [aadi] Received command: WRITE eg.txt 0
+[2025-11-21 17:54:51] [NM] [INFO] [aadi] Processing WRITE command for: eg.txt
+[2025-11-21 17:54:51] [NM] [INFO] [aadi] Redirect successful: Command 'WRITE' for file 'eg.txt' redirected to SS 10.2.140.211:9001
+[2025-11-21 17:55:23] [NM] [INFO] [aadi] Received command: WRITE eg.txt 0
+[2025-11-21 17:55:23] [NM] [INFO] [aadi] Processing WRITE command for: eg.txt
+[2025-11-21 17:55:23] [NM] [INFO] [aadi] Redirect successful: Command 'WRITE' for file 'eg.txt' redirected to SS 10.2.140.211:9001
+[2025-11-21 17:55:30] [NM] [INFO] [krish] Received command: WRITE eg.txt 1
+[2025-11-21 17:55:30] [NM] [INFO] [krish] Processing WRITE command for: eg.txt
+[2025-11-21 17:55:30] [NM] [INFO] [krish] Redirect successful: Command 'WRITE' for file 'eg.txt' redirected to SS 10.2.140.211:9001
+[2025-11-21 17:55:38] [NM] [INFO] [krish] Received command: READ eg.txt
+[2025-11-21 17:55:38] [NM] [INFO] [krish] Processing READ command for: eg.txt
+[2025-11-21 17:55:38] [NM] [INFO] [krish] Redirect successful: Command 'READ' for file 'eg.txt' redirected to SS 10.2.140.211:9001
+[2025-11-21 17:57:31] [NM] [INFO] [aadi] Received command: WRITE eg.txt 0
+[2025-11-21 17:57:31] [NM] [INFO] [aadi] Processing WRITE command for: eg.txt
+[2025-11-21 17:57:31] [NM] [INFO] [aadi] Redirect successful: Command 'WRITE' for file 'eg.txt' redirected to SS 10.2.140.211:9001
+[2025-11-21 17:58:40] [NM] [INFO] [aadi] Client 'aadi' disconnected
+[2025-11-21 17:58:40] [NM] [INFO] [krish] Client 'krish' disconnected
+[2025-11-21 17:59:14] [NM] [INFO] Name Server starting...
+[2025-11-21 17:59:14] [NM] [INFO] [10.2.140.211:8080] Name Server IP: 10.2.140.211, Port: 8080
+[2025-11-21 17:59:14] [NM] [INFO] Heartbeat monitor started
+[2025-11-21 17:59:14] [NM] [INFO] Cache initialized: Capacity=100, Hits=0, Misses=0
+[2025-11-21 17:59:19] [NM] [INFO] [10.2.140.211:9001] Storage Server registered with 0 files
+[2025-11-21 17:59:19] [NM] [INFO] [10.2.140.211:9001] Registered file: file2.txt (owner: system)
+[2025-11-21 17:59:19] [NM] [INFO] [10.2.140.211:9001] Registered file: file1.txt (owner: system)
+[2025-11-21 17:59:19] [NM] [INFO] [10.2.140.211:9001] Registered file: krish.txt (owner: system)
+[2025-11-21 17:59:19] [NM] [INFO] [10.2.140.211:9001] Registered file: 4.txt (owner: system)
+[2025-11-21 17:59:19] [NM] [INFO] [10.2.140.211:9001] Registered file: 7.txt (owner: system)
+[2025-11-21 17:59:19] [NM] [INFO] [10.2.140.211:9001] Registered file: eg.txt (owner: system)
+[2025-11-21 17:59:19] [NM] [INFO] [10.2.140.211:9001] Registered file: stream_test.txt (owner: system)
+[2025-11-21 17:59:40] [NM] [INFO] [aadi] New user 'aadi' registered (first connection)
+[2025-11-21 17:59:46] [NM] [INFO] [aadi] Received command: LIST
+[2025-11-21 17:59:46] [NM] [INFO] [aadi] Processing LIST command
+[2025-11-21 17:59:46] [NM] [INFO] [aadi] LIST response sent: 1 users listed
+[2025-11-21 17:59:49] [NM] [INFO] [aadi] Received command: VIEW
+[2025-11-21 17:59:49] [NM] [INFO] [aadi] Processing VIEW command with flags: 
+[2025-11-21 17:59:49] [NM] [INFO] [aadi] VIEW response sent: 0 files listed (flags: )
+[2025-11-21 17:59:54] [NM] [ERROR] [10.2.140.211:9001] Storage Server 10.2.140.211:9001 marked as DEAD (no heartbeat)
+[2025-11-21 17:59:57] [NM] [INFO] [aadi] Received command: CREATE abc.txt
+[2025-11-21 17:59:57] [NM] [INFO] [aadi] Processing CREATE command for: abc.txt
+[2025-11-21 17:59:57] [NM] [INFO] [aadi] File created: abc.txt (owner: aadi)
+[2025-11-21 18:00:03] [NM] [INFO] [aadi] Received command: WRITE abc.txt 0
+[2025-11-21 18:00:03] [NM] [INFO] [aadi] Processing WRITE command for: abc.txt
+[2025-11-21 18:00:03] [NM] [INFO] [aadi] Redirect successful: Command 'WRITE' for file 'abc.txt' redirected to SS 10.2.140.211:9001
+[2025-11-21 18:00:18] [NM] [INFO] [aadi] Received command: READ abc.txt
+[2025-11-21 18:00:18] [NM] [INFO] [aadi] Processing READ command for: abc.txt
+[2025-11-21 18:00:18] [NM] [INFO] [aadi] Redirect successful: Command 'READ' for file 'abc.txt' redirected to SS 10.2.140.211:9001
+[2025-11-21 18:00:29] [NM] [INFO] [aadi] Received command: WRITE abc.txt 1
+[2025-11-21 18:00:29] [NM] [INFO] [aadi] Processing WRITE command for: abc.txt
+[2025-11-21 18:00:29] [NM] [INFO] [aadi] Redirect successful: Command 'WRITE' for file 'abc.txt' redirected to SS 10.2.140.211:9001
+[2025-11-21 18:00:43] [NM] [INFO] [aadi] Received command: READ abc.txt
+[2025-11-21 18:00:43] [NM] [INFO] [aadi] Processing READ command for: abc.txt
+[2025-11-21 18:00:43] [NM] [INFO] [aadi] Redirect successful: Command 'READ' for file 'abc.txt' redirected to SS 10.2.140.211:9001
+[2025-11-21 18:13:22] [NM] [INFO] Name Server starting...
+[2025-11-21 18:13:22] [NM] [INFO] [10.2.140.211:8080] Name Server IP: 10.2.140.211, Port: 8080
+[2025-11-21 18:13:22] [NM] [INFO] Heartbeat monitor started
+[2025-11-21 18:13:22] [NM] [INFO] Cache initialized: Capacity=100, Hits=0, Misses=0
+[2025-11-21 18:13:27] [NM] [INFO] [10.2.140.211:9001] Storage Server registered with 0 files
+[2025-11-21 18:13:27] [NM] [INFO] [10.2.140.211:9001] Registered file: file2.txt (owner: system)
+[2025-11-21 18:13:27] [NM] [INFO] [10.2.140.211:9001] Registered file: file1.txt (owner: system)
+[2025-11-21 18:13:27] [NM] [INFO] [10.2.140.211:9001] Registered file: krish.txt (owner: system)
+[2025-11-21 18:13:27] [NM] [INFO] [10.2.140.211:9001] Registered file: abc.txt (owner: system)
+[2025-11-21 18:13:27] [NM] [INFO] [10.2.140.211:9001] Registered file: 4.txt (owner: system)
+[2025-11-21 18:13:27] [NM] [INFO] [10.2.140.211:9001] Registered file: 7.txt (owner: system)
+[2025-11-21 18:13:27] [NM] [INFO] [10.2.140.211:9001] Registered file: eg.txt (owner: system)
+[2025-11-21 18:13:27] [NM] [INFO] [10.2.140.211:9001] Registered file: stream_test.txt (owner: system)
+[2025-11-21 18:13:41] [NM] [INFO] [aadi] New user 'aadi' registered (first connection)
+[2025-11-21 18:14:02] [NM] [ERROR] [10.2.140.211:9001] Storage Server 10.2.140.211:9001 marked as DEAD (no heartbeat)
+[2025-11-21 18:14:05] [NM] [INFO] [aadi] Received command: CREATE a.txt
+[2025-11-21 18:14:05] [NM] [INFO] [aadi] Processing CREATE command for: a.txt
+[2025-11-21 18:14:05] [NM] [INFO] [aadi] File created: a.txt (owner: aadi)
+[2025-11-21 18:14:11] [NM] [INFO] [aadi] Received command: WRITE a.txt 0
+[2025-11-21 18:14:11] [NM] [INFO] [aadi] Processing WRITE command for: a.txt
+[2025-11-21 18:14:11] [NM] [INFO] [aadi] Redirect successful: Command 'WRITE' for file 'a.txt' redirected to SS 10.2.140.211:9001
+[2025-11-21 18:14:43] [NM] [INFO] [krish] New user 'krish' registered (first connection)
+[2025-11-21 18:14:52] [NM] [INFO] [aadi] Received command: ADDACCESS -W a.txt krish
+[2025-11-21 18:14:52] [NM] [INFO] [aadi] Processing access control command
+[2025-11-21 18:14:52] [NM] [INFO] [aadi] Access granted: aadi -> krish (W) on file a.txt
+[2025-11-21 18:14:57] [NM] [INFO] [krish] Received command: VIEW
+[2025-11-21 18:14:57] [NM] [INFO] [krish] Processing VIEW command with flags: 
+[2025-11-21 18:14:57] [NM] [INFO] [krish] VIEW response sent: 1 files listed (flags: )
+[2025-11-21 18:15:04] [NM] [INFO] [aadi] Received command: WRITE a.txt 0
+[2025-11-21 18:15:04] [NM] [INFO] [aadi] Processing WRITE command for: a.txt
+[2025-11-21 18:15:04] [NM] [INFO] [aadi] Redirect successful: Command 'WRITE' for file 'a.txt' redirected to SS 10.2.140.211:9001
+[2025-11-21 18:15:11] [NM] [INFO] [krish] Received command: READ a.txt
+[2025-11-21 18:15:11] [NM] [INFO] [krish] Processing READ command for: a.txt
+[2025-11-21 18:15:11] [NM] [INFO] [krish] Redirect successful: Command 'READ' for file 'a.txt' redirected to SS 10.2.140.211:9001
+[2025-11-21 18:15:27] [NM] [INFO] [krish] Received command: WRITE a.txt 1
+[2025-11-21 18:15:27] [NM] [INFO] [krish] Processing WRITE command for: a.txt
+[2025-11-21 18:15:27] [NM] [INFO] [krish] Redirect successful: Command 'WRITE' for file 'a.txt' redirected to SS 10.2.140.211:9001
+[2025-11-21 18:16:09] [NM] [INFO] [krish] Received command: READ a.txt
+[2025-11-21 18:16:09] [NM] [INFO] [krish] Processing READ command for: a.txt
+[2025-11-21 18:16:09] [NM] [INFO] [krish] Redirect successful: Command 'READ' for file 'a.txt' redirected to SS 10.2.140.211:9001
+[2025-11-21 18:17:12] [NM] [INFO] [aadi] Client 'aadi' disconnected
+[2025-11-21 18:17:12] [NM] [INFO] [krish] Client 'krish' disconnected
+[2025-11-21 18:33:36] [NM] [INFO] Name Server starting...
+[2025-11-21 18:33:36] [NM] [INFO] [10.2.12.104:8080] Name Server IP: 10.2.12.104, Port: 8080
+[2025-11-21 18:33:36] [NM] [INFO] Heartbeat monitor started
+[2025-11-21 18:33:36] [NM] [INFO] Cache initialized: Capacity=100, Hits=0, Misses=0
+[2025-11-21 18:33:47] [NM] [INFO] [10.2.12.104:9001] Storage Server registered with 0 files
+[2025-11-21 18:33:47] [NM] [INFO] [10.2.12.104:9001] Registered file: stream_test.txt (owner: system)
+[2025-11-21 18:33:47] [NM] [INFO] [10.2.12.104:9001] Registered file: abc.txt (owner: system)
+[2025-11-21 18:33:47] [NM] [INFO] [10.2.12.104:9001] Registered file: file1.txt (owner: system)
+[2025-11-21 18:33:47] [NM] [INFO] [10.2.12.104:9001] Registered file: krish.txt (owner: system)
+[2025-11-21 18:33:47] [NM] [INFO] [10.2.12.104:9001] Registered file: 4.txt (owner: system)
+[2025-11-21 18:33:47] [NM] [INFO] [10.2.12.104:9001] Registered file: a.txt (owner: system)
+[2025-11-21 18:33:47] [NM] [INFO] [10.2.12.104:9001] Registered file: 7.txt (owner: system)
+[2025-11-21 18:33:47] [NM] [INFO] [10.2.12.104:9001] Registered file: file2.txt (owner: system)
+[2025-11-21 18:33:47] [NM] [INFO] [10.2.12.104:9001] Registered file: eg.txt (owner: system)
+[2025-11-21 18:34:26] [NM] [ERROR] [10.2.12.104:9001] Storage Server 10.2.12.104:9001 marked as DEAD (no heartbeat)
+[2025-11-21 18:34:38] [NM] [INFO] [krish] New user 'krish' registered (first connection)
+[2025-11-21 18:34:41] [NM] [INFO] [aadi] New user 'aadi' registered (first connection)
+[2025-11-21 18:34:51] [NM] [INFO] [krish] Received command: LIST
+[2025-11-21 18:34:51] [NM] [INFO] [krish] Processing LIST command
+[2025-11-21 18:34:51] [NM] [INFO] [krish] LIST response sent: 2 users listed
+[2025-11-21 18:34:53] [NM] [INFO] [krish] Received command: VIEW
+[2025-11-21 18:34:53] [NM] [INFO] [krish] Processing VIEW command with flags: 
+[2025-11-21 18:34:53] [NM] [INFO] [krish] VIEW response sent: 0 files listed (flags: )
+[2025-11-21 18:35:05] [NM] [INFO] [krish] Received command: CREATE in.txt
+[2025-11-21 18:35:05] [NM] [INFO] [krish] Processing CREATE command for: in.txt
+[2025-11-21 18:35:05] [NM] [INFO] [krish] File created: in.txt (owner: krish)
+[2025-11-21 18:35:11] [NM] [INFO] [krish] Client 'krish' disconnected
+[2025-11-21 18:35:13] [NM] [INFO] [aadi] Client 'aadi' disconnected
+[2025-11-21 18:39:04] [NM] [INFO] Name Server starting...
+[2025-11-21 18:39:04] [NM] [INFO] [10.2.12.104:8080] Name Server IP: 10.2.12.104, Port: 8080
+[2025-11-21 18:39:04] [NM] [INFO] Heartbeat monitor started
+[2025-11-21 18:39:04] [NM] [INFO] Cache initialized: Capacity=100, Hits=0, Misses=0
+[2025-11-21 18:42:00] [NM] [INFO] [10.2.12.104:9001] Storage Server registered with 0 files
+[2025-11-21 18:42:00] [NM] [INFO] [10.2.12.104:9001] Registered file: stream_test.txt (owner: system)
+[2025-11-21 18:42:00] [NM] [INFO] [10.2.12.104:9001] Registered file: in.txt (owner: system)
+[2025-11-21 18:42:00] [NM] [INFO] [10.2.12.104:9001] Registered file: abc.txt (owner: system)
+[2025-11-21 18:42:00] [NM] [INFO] [10.2.12.104:9001] Registered file: file1.txt (owner: system)
+[2025-11-21 18:42:00] [NM] [INFO] [10.2.12.104:9001] Registered file: krish.txt (owner: system)
+[2025-11-21 18:42:00] [NM] [INFO] [10.2.12.104:9001] Registered file: 4.txt (owner: system)
+[2025-11-21 18:42:00] [NM] [INFO] [10.2.12.104:9001] Registered file: a.txt (owner: system)
+[2025-11-21 18:42:00] [NM] [INFO] [10.2.12.104:9001] Registered file: 7.txt (owner: system)
+[2025-11-21 18:42:00] [NM] [INFO] [10.2.12.104:9001] Registered file: file2.txt (owner: system)
+[2025-11-21 18:42:00] [NM] [INFO] [10.2.12.104:9001] Registered file: eg.txt (owner: system)
+[2025-11-21 18:42:34] [NM] [ERROR] [10.2.12.104:9001] Storage Server 10.2.12.104:9001 marked as DEAD (no heartbeat)
+[2025-11-21 18:45:10] [NM] [INFO] Name Server starting...
+[2025-11-21 18:45:10] [NM] [INFO] [10.2.12.104:8080] Name Server IP: 10.2.12.104, Port: 8080
+[2025-11-21 18:45:10] [NM] [INFO] Heartbeat monitor started
+[2025-11-21 18:45:10] [NM] [INFO] Cache initialized: Capacity=100, Hits=0, Misses=0
+[2025-11-21 18:46:25] [NM] [INFO] [10.42.0.145:9001] Storage Server registered with 0 files
+[2025-11-21 18:46:25] [NM] [INFO] [10.42.0.145:9001] Registered file: file2.txt (owner: system)
+[2025-11-21 18:46:25] [NM] [INFO] [10.42.0.145:9001] Registered file: file1.txt (owner: system)
+[2025-11-21 18:46:25] [NM] [INFO] [10.42.0.145:9001] Registered file: krish.txt (owner: system)
+[2025-11-21 18:46:25] [NM] [INFO] [10.42.0.145:9001] Registered file: abc.txt (owner: system)
+[2025-11-21 18:46:25] [NM] [INFO] [10.42.0.145:9001] Registered file: 4.txt (owner: system)
+[2025-11-21 18:46:25] [NM] [INFO] [10.42.0.145:9001] Registered file: 7.txt (owner: system)
+[2025-11-21 18:46:25] [NM] [INFO] [10.42.0.145:9001] Registered file: a.txt (owner: system)
+[2025-11-21 18:46:25] [NM] [INFO] [10.42.0.145:9001] Registered file: eg.txt (owner: system)
+[2025-11-21 18:46:25] [NM] [INFO] [10.42.0.145:9001] Registered file: stream_test.txt (owner: system)
+[2025-11-21 18:47:00] [NM] [ERROR] [10.42.0.145:9001] Storage Server 10.42.0.145:9001 marked as DEAD (no heartbeat)
+[2025-11-21 18:47:40] [NM] [INFO] [krish] New user 'krish' registered (first connection)
+[2025-11-21 18:47:51] [NM] [INFO] [krish] Received command: CREATE aa.txt
+[2025-11-21 18:47:51] [NM] [INFO] [krish] Processing CREATE command for: aa.txt
+[2025-11-21 18:47:51] [NM] [INFO] [krish] File created: aa.txt (owner: krish)
+[2025-11-21 18:51:37] [NM] [INFO] [10.2.12.104:9001] Storage Server registered with 0 files
+[2025-11-21 18:51:37] [NM] [INFO] [10.2.12.104:9001] Registered file: stream_test.txt (owner: system)
+[2025-11-21 18:51:37] [NM] [INFO] [10.2.12.104:9001] Registered file: in.txt (owner: system)
+[2025-11-21 18:51:37] [NM] [INFO] [10.2.12.104:9001] Registered file: abc.txt (owner: system)
+[2025-11-21 18:51:37] [NM] [INFO] [10.2.12.104:9001] Registered file: file1.txt (owner: system)
+[2025-11-21 18:51:37] [NM] [INFO] [10.2.12.104:9001] Registered file: krish.txt (owner: system)
+[2025-11-21 18:51:37] [NM] [INFO] [10.2.12.104:9001] Registered file: 4.txt (owner: system)
+[2025-11-21 18:51:37] [NM] [INFO] [10.2.12.104:9001] Registered file: a.txt (owner: system)
+[2025-11-21 18:51:37] [NM] [INFO] [10.2.12.104:9001] Registered file: 7.txt (owner: system)
+[2025-11-21 18:51:37] [NM] [INFO] [10.2.12.104:9001] Registered file: file2.txt (owner: system)
+[2025-11-21 18:51:37] [NM] [INFO] [10.2.12.104:9001] Registered file: eg.txt (owner: system)
+[2025-11-21 18:52:10] [NM] [ERROR] [10.2.12.104:9001] Storage Server 10.2.12.104:9001 marked as DEAD (no heartbeat)
+[2025-11-21 18:52:24] [NM] [INFO] [10.2.12.104:9002] Storage Server registered with 0 files
+[2025-11-21 18:52:24] [NM] [INFO] [10.2.12.104:9002] Registered file: stream_test.txt (owner: system)
+[2025-11-21 18:52:24] [NM] [INFO] [10.2.12.104:9002] Registered file: in.txt (owner: system)
+[2025-11-21 18:52:24] [NM] [INFO] [10.2.12.104:9002] Registered file: abc.txt (owner: system)
+[2025-11-21 18:52:24] [NM] [INFO] [10.2.12.104:9002] Registered file: file1.txt (owner: system)
+[2025-11-21 18:52:24] [NM] [INFO] [10.2.12.104:9002] Registered file: krish.txt (owner: system)
+[2025-11-21 18:52:24] [NM] [INFO] [10.2.12.104:9002] Registered file: 4.txt (owner: system)
+[2025-11-21 18:52:24] [NM] [INFO] [10.2.12.104:9002] Registered file: a.txt (owner: system)
+[2025-11-21 18:52:24] [NM] [INFO] [10.2.12.104:9002] Registered file: 7.txt (owner: system)
+[2025-11-21 18:52:24] [NM] [INFO] [10.2.12.104:9002] Registered file: file2.txt (owner: system)
+[2025-11-21 18:52:24] [NM] [INFO] [10.2.12.104:9002] Registered file: eg.txt (owner: system)
+[2025-11-21 18:52:30] [NM] [INFO] [krish] Client 'krish' disconnected
+[2025-11-21 18:52:35] [NM] [INFO] [krish] User 'krish' logged in (returning user)
+[2025-11-21 18:52:42] [NM] [INFO] [aadi] New user 'aadi' registered (first connection)
+[2025-11-21 18:52:51] [NM] [INFO] [krish] Received command: VIEW
+[2025-11-21 18:52:51] [NM] [INFO] [krish] Processing VIEW command with flags: 
+[2025-11-21 18:52:51] [NM] [INFO] [krish] VIEW response sent: 1 files listed (flags: )
+[2025-11-21 18:52:59] [NM] [INFO] [krish] Received command: INFO aa.txt
+[2025-11-21 18:52:59] [NM] [INFO] [krish] INFO request for file: aa.txt
+[2025-11-21 18:53:24] [NM] [INFO] Name Server starting...
+[2025-11-21 18:53:24] [NM] [INFO] [10.2.12.104:8080] Name Server IP: 10.2.12.104, Port: 8080
+[2025-11-21 18:53:24] [NM] [INFO] Heartbeat monitor started
+[2025-11-21 18:53:24] [NM] [INFO] Cache initialized: Capacity=100, Hits=0, Misses=0
+[2025-11-21 18:53:31] [NM] [INFO] [10.2.12.104:9001] Storage Server registered with 0 files
+[2025-11-21 18:53:31] [NM] [INFO] [10.2.12.104:9001] Registered file: stream_test.txt (owner: system)
+[2025-11-21 18:53:31] [NM] [INFO] [10.2.12.104:9001] Registered file: in.txt (owner: system)
+[2025-11-21 18:53:31] [NM] [INFO] [10.2.12.104:9001] Registered file: abc.txt (owner: system)
+[2025-11-21 18:53:31] [NM] [INFO] [10.2.12.104:9001] Registered file: file1.txt (owner: system)
+[2025-11-21 18:53:31] [NM] [INFO] [10.2.12.104:9001] Registered file: krish.txt (owner: system)
+[2025-11-21 18:53:31] [NM] [INFO] [10.2.12.104:9001] Registered file: 4.txt (owner: system)
+[2025-11-21 18:53:31] [NM] [INFO] [10.2.12.104:9001] Registered file: a.txt (owner: system)
+[2025-11-21 18:53:31] [NM] [INFO] [10.2.12.104:9001] Registered file: 7.txt (owner: system)
+[2025-11-21 18:53:31] [NM] [INFO] [10.2.12.104:9001] Registered file: file2.txt (owner: system)
+[2025-11-21 18:53:31] [NM] [INFO] [10.2.12.104:9001] Registered file: eg.txt (owner: system)
+[2025-11-21 18:53:34] [NM] [INFO] [10.2.12.104:9002] Storage Server registered with 0 files
+[2025-11-21 18:53:34] [NM] [INFO] [10.2.12.104:9002] Registered file: stream_test.txt (owner: system)
+[2025-11-21 18:53:34] [NM] [INFO] [10.2.12.104:9002] Registered file: in.txt (owner: system)
+[2025-11-21 18:53:34] [NM] [INFO] [10.2.12.104:9002] Registered file: abc.txt (owner: system)
+[2025-11-21 18:53:34] [NM] [INFO] [10.2.12.104:9002] Registered file: file1.txt (owner: system)
+[2025-11-21 18:53:34] [NM] [INFO] [10.2.12.104:9002] Registered file: krish.txt (owner: system)
+[2025-11-21 18:53:34] [NM] [INFO] [10.2.12.104:9002] Registered file: 4.txt (owner: system)
+[2025-11-21 18:53:34] [NM] [INFO] [10.2.12.104:9002] Registered file: a.txt (owner: system)
+[2025-11-21 18:53:34] [NM] [INFO] [10.2.12.104:9002] Registered file: 7.txt (owner: system)
+[2025-11-21 18:53:34] [NM] [INFO] [10.2.12.104:9002] Registered file: file2.txt (owner: system)
+[2025-11-21 18:53:34] [NM] [INFO] [10.2.12.104:9002] Registered file: eg.txt (owner: system)
+[2025-11-21 18:53:45] [NM] [INFO] [krish] New user 'krish' registered (first connection)
+[2025-11-21 18:53:47] [NM] [INFO] [krish] Received command: VIEW
+[2025-11-21 18:53:47] [NM] [INFO] [krish] Processing VIEW command with flags: 
+[2025-11-21 18:53:47] [NM] [INFO] [krish] VIEW response sent: 0 files listed (flags: )
+[2025-11-21 18:53:50] [NM] [INFO] [krish] Received command: LIST
+[2025-11-21 18:53:50] [NM] [INFO] [krish] Processing LIST command
+[2025-11-21 18:53:50] [NM] [INFO] [krish] LIST response sent: 1 users listed
+[2025-11-21 18:54:00] [NM] [INFO] [krish] Received command: CREATE hi.txt
+[2025-11-21 18:54:00] [NM] [INFO] [krish] Processing CREATE command for: hi.txt
+[2025-11-21 18:54:00] [NM] [INFO] File hi.txt replicated to 1 backup servers
+[2025-11-21 18:54:00] [NM] [INFO] [krish] File created: hi.txt (owner: krish)
+[2025-11-21 18:54:04] [NM] [ERROR] [10.2.12.104:9001] Storage Server 10.2.12.104:9001 marked as DEAD (no heartbeat)
+[2025-11-21 18:54:05] [NM] [INFO] [krish] Received command: INFO hi.txt
+[2025-11-21 18:54:05] [NM] [INFO] [krish] INFO request for file: hi.txt
+[2025-11-21 18:54:05] [NM] [INFO] [krish] INFO sent for file: hi.txt (size: 0 bytes)
+[2025-11-21 18:54:12] [NM] [INFO] [krish] Received command: quit
+[2025-11-21 18:54:12] [NM] [ERROR] [krish] Unknown command received: QUIT
+[2025-11-21 18:54:14] [NM] [ERROR] [10.2.12.104:9002] Storage Server 10.2.12.104:9002 marked as DEAD (no heartbeat)
+[2025-11-21 18:54:14] [NM] [INFO] [krish] Received command: QUIT
+[2025-11-21 18:54:14] [NM] [ERROR] [krish] Unknown command received: QUIT
+[2025-11-21 18:54:16] [NM] [INFO] [krish] Client 'krish' disconnected
+[2025-11-21 18:54:20] [NM] [INFO] [krish] User 'krish' logged in (returning user)
+[2025-11-21 18:54:26] [NM] [INFO] [krish] Received command: INFO hi.txt
+[2025-11-21 18:54:26] [NM] [INFO] [krish] INFO request for file: hi.txt
+[2025-11-21 18:54:26] [NM] [INFO] [krish] INFO sent for file: hi.txt (size: 0 bytes)
+[2025-11-21 18:58:09] [NM] [INFO] [krish] Received command: CREATEFOLDER docs
+[2025-11-21 18:58:09] [NM] [INFO] [krish] Folder created: docs
+[2025-11-21 18:58:46] [NM] [INFO] [krish] Received command: CREATEFOLDER aaa
+[2025-11-21 18:58:46] [NM] [INFO] [krish] Folder created: aaa
+[2025-11-21 18:58:54] [NM] [INFO] [krish] Received command: CREATE rep.txt
+[2025-11-21 18:58:54] [NM] [INFO] [krish] Processing CREATE command for: rep.txt
+[2025-11-21 18:58:54] [NM] [INFO] [krish] File created: rep.txt (owner: krish)
+[2025-11-21 18:59:01] [NM] [INFO] [krish] Received command: WRITE rep.txt
+[2025-11-21 18:59:01] [NM] [INFO] [krish] Processing WRITE command for: rep.txt
+[2025-11-21 18:59:01] [NM] [INFO] [krish] Redirect successful: Command 'WRITE' for file 'rep.txt' redirected to SS 10.2.12.104:9002
+[2025-11-21 18:59:11] [NM] [INFO] [krish] Received command: WRITE rep.txt 0
+[2025-11-21 18:59:11] [NM] [INFO] [krish] Processing WRITE command for: rep.txt
+[2025-11-21 18:59:11] [NM] [INFO] [krish] Redirect successful: Command 'WRITE' for file 'rep.txt' redirected to SS 10.2.12.104:9002
+[2025-11-21 18:59:34] [NM] [INFO] [krish] Received command: MOVE rep.txt docs
+[2025-11-21 18:59:34] [NM] [INFO] [krish] Moved file rep.txt to folder docs
+[2025-11-21 18:59:54] [NM] [INFO] [krish] Received command: VIEWFOLDER docs
+[2025-11-21 18:59:54] [NM] [INFO] [krish] Viewed folder: docs (1 files)
+[2025-11-21 19:00:10] [NM] [INFO] [krish] Received command: CREATEFOLDER docs/proj
+[2025-11-21 19:00:10] [NM] [INFO] [krish] Folder created: docs/proj
+[2025-11-21 19:00:12] [NM] [INFO] [krish] Received command: LIST
+[2025-11-21 19:00:12] [NM] [INFO] [krish] Processing LIST command
+[2025-11-21 19:00:12] [NM] [INFO] [krish] LIST response sent: 1 users listed
+[2025-11-21 19:00:17] [NM] [INFO] [krish] Received command: VIEW
+[2025-11-21 19:00:17] [NM] [INFO] [krish] Processing VIEW command with flags: 
+[2025-11-21 19:00:17] [NM] [INFO] [krish] VIEW response sent: 5 files listed (flags: )
+[2025-11-21 19:07:54] [NM] [INFO] Name Server starting...
+[2025-11-21 19:07:54] [NM] [INFO] [10.2.12.104:8080] Name Server IP: 10.2.12.104, Port: 8080
+[2025-11-21 19:07:54] [NM] [INFO] Heartbeat monitor started
+[2025-11-21 19:07:54] [NM] [INFO] Cache initialized: Capacity=100, Hits=0, Misses=0
+[2025-11-21 19:08:00] [NM] [INFO] [10.2.12.104:9001] Storage Server registered with 0 files
+[2025-11-21 19:08:00] [NM] [INFO] [10.2.12.104:9001] Registered file: stream_test.txt (owner: system)
+[2025-11-21 19:08:00] [NM] [INFO] [10.2.12.104:9001] Registered file: rep.txt (owner: system)
+[2025-11-21 19:08:00] [NM] [INFO] [10.2.12.104:9001] Registered file: in.txt (owner: system)
+[2025-11-21 19:08:00] [NM] [INFO] [10.2.12.104:9001] Registered file: abc.txt (owner: system)
+[2025-11-21 19:08:00] [NM] [INFO] [10.2.12.104:9001] Registered file: hi.txt (owner: system)
+[2025-11-21 19:08:00] [NM] [INFO] [10.2.12.104:9001] Registered file: file1.txt (owner: system)
+[2025-11-21 19:08:00] [NM] [INFO] [10.2.12.104:9001] Registered file: krish.txt (owner: system)
+[2025-11-21 19:08:00] [NM] [INFO] [10.2.12.104:9001] Registered file: 4.txt (owner: system)
+[2025-11-21 19:08:00] [NM] [INFO] [10.2.12.104:9001] Registered file: a.txt (owner: system)
+[2025-11-21 19:08:00] [NM] [INFO] [10.2.12.104:9001] Registered file: 7.txt (owner: system)
+[2025-11-21 19:08:00] [NM] [INFO] [10.2.12.104:9001] Registered file: file2.txt (owner: system)
+[2025-11-21 19:08:00] [NM] [INFO] [10.2.12.104:9001] Registered file: eg.txt (owner: system)
+[2025-11-21 19:08:17] [NM] [INFO] Name Server starting...
+[2025-11-21 19:08:17] [NM] [INFO] [10.2.12.104:8080] Name Server IP: 10.2.12.104, Port: 8080
+[2025-11-21 19:08:17] [NM] [INFO] Heartbeat monitor started
+[2025-11-21 19:08:17] [NM] [INFO] Cache initialized: Capacity=100, Hits=0, Misses=0
+[2025-11-21 19:08:21] [NM] [INFO] [10.2.12.104:9001] Storage Server registered with 0 files
+[2025-11-21 19:08:21] [NM] [INFO] [10.2.12.104:9001] Registered file: stream_test.txt (owner: system)
+[2025-11-21 19:08:21] [NM] [INFO] [10.2.12.104:9001] Registered file: rep.txt (owner: system)
+[2025-11-21 19:08:21] [NM] [INFO] [10.2.12.104:9001] Registered file: in.txt (owner: system)
+[2025-11-21 19:08:21] [NM] [INFO] [10.2.12.104:9001] Registered file: abc.txt (owner: system)
+[2025-11-21 19:08:21] [NM] [INFO] [10.2.12.104:9001] Registered file: hi.txt (owner: system)
+[2025-11-21 19:08:21] [NM] [INFO] [10.2.12.104:9001] Registered file: file1.txt (owner: system)
+[2025-11-21 19:08:21] [NM] [INFO] [10.2.12.104:9001] Registered file: krish.txt (owner: system)
+[2025-11-21 19:08:21] [NM] [INFO] [10.2.12.104:9001] Registered file: 4.txt (owner: system)
+[2025-11-21 19:08:21] [NM] [INFO] [10.2.12.104:9001] Registered file: a.txt (owner: system)
+[2025-11-21 19:08:21] [NM] [INFO] [10.2.12.104:9001] Registered file: 7.txt (owner: system)
+[2025-11-21 19:08:21] [NM] [INFO] [10.2.12.104:9001] Registered file: file2.txt (owner: system)
+[2025-11-21 19:08:21] [NM] [INFO] [10.2.12.104:9001] Registered file: eg.txt (owner: system)
+[2025-11-21 19:08:26] [NM] [INFO] [krish] New user 'krish' registered (first connection)
+[2025-11-21 19:08:36] [NM] [INFO] [krish] Received command: VIEW
+[2025-11-21 19:08:36] [NM] [INFO] [krish] Processing VIEW command with flags: 
+[2025-11-21 19:08:36] [NM] [INFO] [krish] VIEW response sent: 0 files listed (flags: )
+[2025-11-21 19:08:43] [NM] [INFO] [krish] Received command: CREATE a.txt
+[2025-11-21 19:08:43] [NM] [INFO] [krish] Processing CREATE command for: a.txt
+[2025-11-21 19:08:57] [NM] [ERROR] [10.2.12.104:9001] Storage Server 10.2.12.104:9001 marked as DEAD (no heartbeat)
+[2025-11-21 19:08:58] [NM] [INFO] [krish] Received command: CREATE aab.txt
+[2025-11-21 19:08:58] [NM] [INFO] [krish] Processing CREATE command for: aab.txt
+[2025-11-21 19:08:58] [NM] [INFO] [krish] File created: aab.txt (owner: krish)
+[2025-11-21 19:09:15] [NM] [INFO] [krish] Received command: CREATEFOLDER docs
+[2025-11-21 19:09:15] [NM] [INFO] [krish] Folder created: docs
+[2025-11-21 19:09:28] [NM] [INFO] [krish] Received command: VIEW
+[2025-11-21 19:09:28] [NM] [INFO] [krish] Processing VIEW command with flags: 
+[2025-11-21 19:09:28] [NM] [INFO] [krish] VIEW response sent: 2 files listed (flags: )
+[2025-11-21 19:09:30] [NM] [INFO] [krish] Received command: LIST
+[2025-11-21 19:09:30] [NM] [INFO] [krish] Processing LIST command
+[2025-11-21 19:09:30] [NM] [INFO] [krish] LIST response sent: 1 users listed
+[2025-11-21 19:09:31] [NM] [INFO] [krish] Received command: VIEW
+[2025-11-21 19:09:31] [NM] [INFO] [krish] Processing VIEW command with flags: 
+[2025-11-21 19:09:31] [NM] [INFO] [krish] VIEW response sent: 2 files listed (flags: )
+[2025-11-21 19:09:38] [NM] [INFO] [krish] Received command: CREATFOLDER imp
+[2025-11-21 19:09:38] [NM] [ERROR] [krish] Unknown command received: CREATFOLDER
+[2025-11-21 19:09:45] [NM] [INFO] [krish] Received command: CREATEFOLDER imp
+[2025-11-21 19:09:45] [NM] [INFO] [krish] Folder created: imp
+[2025-11-21 19:10:10] [NM] [INFO] [krish] Received command: MOVE aab.txt docs
+[2025-11-21 19:10:10] [NM] [INFO] [krish] Moved file aab.txt to folder docs
+[2025-11-21 19:10:13] [NM] [INFO] [krish] Received command: VIEW
+[2025-11-21 19:10:13] [NM] [INFO] [krish] Processing VIEW command with flags: 
+[2025-11-21 19:10:13] [NM] [INFO] [krish] VIEW response sent: 3 files listed (flags: )
+[2025-11-21 19:10:24] [NM] [INFO] [krish] Received command: VIEWFOLDER docs
+[2025-11-21 19:10:24] [NM] [INFO] [krish] Viewed folder: docs (1 files)
+[2025-11-21 19:12:05] [NM] [INFO] [krish] Client 'krish' disconnected
+[2025-11-21 19:13:18] [NM] [INFO] Name Server starting...
+[2025-11-21 19:13:18] [NM] [INFO] [10.2.12.104:8080] Name Server IP: 10.2.12.104, Port: 8080
+[2025-11-21 19:13:18] [NM] [INFO] Heartbeat monitor started
+[2025-11-21 19:13:18] [NM] [INFO] Cache initialized: Capacity=100, Hits=0, Misses=0
+[2025-11-21 19:13:23] [NM] [INFO] [10.2.12.104:9001] Storage Server registered with 0 files
+[2025-11-21 19:13:23] [NM] [INFO] [10.2.12.104:9001] Registered file: stream_test.txt (owner: system)
+[2025-11-21 19:13:23] [NM] [INFO] [10.2.12.104:9001] Registered file: rep.txt (owner: system)
+[2025-11-21 19:13:23] [NM] [INFO] [10.2.12.104:9001] Registered file: in.txt (owner: system)
+[2025-11-21 19:13:23] [NM] [INFO] [10.2.12.104:9001] Registered file: abc.txt (owner: system)
+[2025-11-21 19:13:23] [NM] [INFO] [10.2.12.104:9001] Registered file: hi.txt (owner: system)
+[2025-11-21 19:13:23] [NM] [INFO] [10.2.12.104:9001] Registered file: file1.txt (owner: system)
+[2025-11-21 19:13:23] [NM] [INFO] [10.2.12.104:9001] Registered file: krish.txt (owner: system)
+[2025-11-21 19:13:23] [NM] [INFO] [10.2.12.104:9001] Registered file: 4.txt (owner: system)
+[2025-11-21 19:13:23] [NM] [INFO] [10.2.12.104:9001] Registered file: a.txt (owner: system)
+[2025-11-21 19:13:23] [NM] [INFO] [10.2.12.104:9001] Registered file: 7.txt (owner: system)
+[2025-11-21 19:13:23] [NM] [INFO] [10.2.12.104:9001] Registered file: aab.txt (owner: system)
+[2025-11-21 19:13:23] [NM] [INFO] [10.2.12.104:9001] Registered file: file2.txt (owner: system)
+[2025-11-21 19:13:23] [NM] [INFO] [10.2.12.104:9001] Registered file: eg.txt (owner: system)
+[2025-11-21 19:14:40] [NM] [INFO] Name Server starting...
+[2025-11-21 19:14:40] [NM] [INFO] [10.2.12.104:8080] Name Server IP: 10.2.12.104, Port: 8080
+[2025-11-21 19:14:40] [NM] [INFO] Heartbeat monitor started
+[2025-11-21 19:14:40] [NM] [INFO] Cache initialized: Capacity=100, Hits=0, Misses=0
+[2025-11-21 19:14:46] [NM] [INFO] [10.2.12.104:9001] Storage Server registered with 0 files
+[2025-11-21 19:14:46] [NM] [INFO] [10.2.12.104:9001] Registered file: stream_test.txt (owner: system)
+[2025-11-21 19:14:52] [NM] [INFO] [krish] New user 'krish' registered (first connection)
+[2025-11-21 19:14:57] [NM] [INFO] [krish] Received command: CREATE a.txt
+[2025-11-21 19:14:57] [NM] [INFO] [krish] Processing CREATE command for: a.txt
+[2025-11-21 19:14:57] [NM] [INFO] [krish] File created: a.txt (owner: krish)
+[2025-11-21 19:15:11] [NM] [INFO] [krish] Received command: CREATEFOLDER docs
+[2025-11-21 19:15:11] [NM] [INFO] [krish] Folder created: docs
+[2025-11-21 19:15:20] [NM] [ERROR] [10.2.12.104:9001] Storage Server 10.2.12.104:9001 marked as DEAD (no heartbeat)
+[2025-11-21 19:15:33] [NM] [INFO] [krish] Received command: CREATEFOLDER docs/imp
+[2025-11-21 19:15:33] [NM] [INFO] [krish] Folder created: docs/imp
+[2025-11-21 19:15:43] [NM] [INFO] [krish] Received command: VIEW
+[2025-11-21 19:15:43] [NM] [INFO] [krish] Processing VIEW command with flags: 
+[2025-11-21 19:15:43] [NM] [INFO] [krish] VIEW response sent: 3 files listed (flags: )
+[2025-11-21 19:16:04] [NM] [INFO] [krish] Received command: MOVE a.txt docs
+[2025-11-21 19:16:04] [NM] [INFO] [krish] Moved file a.txt to folder docs
+[2025-11-21 19:16:19] [NM] [INFO] [krish] Received command: VIEWFOLDER docs
+[2025-11-21 19:16:19] [NM] [INFO] [krish] Viewed folder: docs (1 files)
+[2025-11-21 19:19:17] [NM] [INFO] [krish] Client 'krish' disconnected
+[2025-11-21 19:20:04] [NM] [INFO] Name Server starting...
+[2025-11-21 19:20:04] [NM] [INFO] [10.2.12.104:8080] Name Server IP: 10.2.12.104, Port: 8080
+[2025-11-21 19:20:04] [NM] [INFO] Heartbeat monitor started
+[2025-11-21 19:20:04] [NM] [INFO] Cache initialized: Capacity=100, Hits=0, Misses=0
+[2025-11-21 19:20:09] [NM] [INFO] [10.2.12.104:9001] Storage Server registered with 0 files
+[2025-11-21 19:20:09] [NM] [INFO] [10.2.12.104:9001] Registered file: stream_test.txt (owner: system)
+[2025-11-21 19:20:13] [NM] [INFO] [krish] New user 'krish' registered (first connection)
+[2025-11-21 19:20:15] [NM] [INFO] [krish] Received command: VIEW
+[2025-11-21 19:20:15] [NM] [INFO] [krish] Processing VIEW command with flags: 
+[2025-11-21 19:20:15] [NM] [INFO] [krish] VIEW response sent: 0 files listed (flags: )
+[2025-11-21 19:20:17] [NM] [INFO] [krish] Received command: IST
+[2025-11-21 19:20:17] [NM] [ERROR] [krish] Unknown command received: IST
+[2025-11-21 19:20:19] [NM] [INFO] [krish] Received command: LIST
+[2025-11-21 19:20:19] [NM] [INFO] [krish] Processing LIST command
+[2025-11-21 19:20:19] [NM] [INFO] [krish] LIST response sent: 1 users listed
+[2025-11-21 19:20:24] [NM] [INFO] [krish] Received command: CREATE a.txt
+[2025-11-21 19:20:24] [NM] [INFO] [krish] Processing CREATE command for: a.txt
+[2025-11-21 19:20:24] [NM] [INFO] [krish] File created: a.txt (owner: krish)
+[2025-11-21 19:20:30] [NM] [INFO] [krish] Received command: CREATEFOLDER docs
+[2025-11-21 19:20:30] [NM] [INFO] [krish] Folder created: docs
+[2025-11-21 19:20:36] [NM] [INFO] [krish] Received command: CREATEFOLDER docs/imp
+[2025-11-21 19:20:36] [NM] [INFO] [krish] Folder created: docs/imp
+[2025-11-21 19:20:44] [NM] [ERROR] [10.2.12.104:9001] Storage Server 10.2.12.104:9001 marked as DEAD (no heartbeat)
+[2025-11-21 19:21:24] [NM] [INFO] [krish] Received command: MOVE a.txt docs
+[2025-11-21 19:21:24] [NM] [INFO] [krish] Moved file a.txt to folder docs
+[2025-11-21 19:21:30] [NM] [INFO] [krish] Received command: VIEW
+[2025-11-21 19:21:30] [NM] [INFO] [krish] Processing VIEW command with flags: 
+[2025-11-21 19:21:30] [NM] [INFO] [krish] VIEW response sent: 3 files listed (flags: )
+[2025-11-21 19:23:04] [NM] [INFO] [krish] Client 'krish' disconnected
+[2025-11-21 19:23:28] [NM] [INFO] Name Server starting...
+[2025-11-21 19:23:28] [NM] [INFO] [10.2.12.104:8080] Name Server IP: 10.2.12.104, Port: 8080
+[2025-11-21 19:23:28] [NM] [INFO] Heartbeat monitor started
+[2025-11-21 19:23:28] [NM] [INFO] Cache initialized: Capacity=100, Hits=0, Misses=0
+[2025-11-21 19:23:31] [NM] [INFO] [10.2.12.104:9001] Storage Server registered with 0 files
+[2025-11-21 19:23:31] [NM] [INFO] [10.2.12.104:9001] Registered file: stream_test.txt (owner: system)
+[2025-11-21 19:23:38] [NM] [INFO] [krish] New user 'krish' registered (first connection)
+[2025-11-21 19:23:43] [NM] [INFO] [krish] Received command: CREATEFOLDER doc
+[2025-11-21 19:23:43] [NM] [INFO] [krish] Folder created: doc
+[2025-11-21 19:23:51] [NM] [INFO] [krish] Received command: CREATEFOLDER doc/imp
+[2025-11-21 19:23:51] [NM] [INFO] [krish] Folder created: doc/imp
+[2025-11-21 19:23:58] [NM] [INFO] [krish] Received command: CREATEFOLDER doc/imp
+[2025-11-21 19:24:02] [NM] [INFO] [krish] Received command: CREATE a.txt
+[2025-11-21 19:24:02] [NM] [INFO] [krish] Processing CREATE command for: a.txt
+[2025-11-21 19:24:02] [NM] [INFO] [krish] File created: a.txt (owner: krish)
+[2025-11-21 19:24:08] [NM] [ERROR] [10.2.12.104:9001] Storage Server 10.2.12.104:9001 marked as DEAD (no heartbeat)
+[2025-11-21 19:24:12] [NM] [INFO] [krish] Received command: MOVE a.txt doc
+[2025-11-21 19:24:12] [NM] [INFO] [krish] Moved file a.txt to folder doc
+[2025-11-21 19:24:33] [NM] [INFO] [krish] Received command: VIEWFOLDER doc
+[2025-11-21 19:24:33] [NM] [INFO] [krish] Viewed folder: doc (1 files)
+[2025-11-21 19:24:39] [NM] [INFO] [krish] Received command: VIEWFOLDER doc/imp
+[2025-11-21 19:24:39] [NM] [INFO] [krish] Viewed folder: doc/imp (0 files)
+[2025-11-21 19:26:03] [NM] [INFO] [krish] Received command: MOVEFILE a.txt doc
+[2025-11-21 19:26:03] [NM] [ERROR] [krish] Unknown command received: MOVEFILE
+[2025-11-21 19:26:35] [NM] [INFO] Name Server starting...
+[2025-11-21 19:26:35] [NM] [INFO] [10.2.12.104:8080] Name Server IP: 10.2.12.104, Port: 8080
+[2025-11-21 19:26:35] [NM] [INFO] Heartbeat monitor started
+[2025-11-21 19:26:35] [NM] [INFO] Cache initialized: Capacity=100, Hits=0, Misses=0
+[2025-11-21 19:26:38] [NM] [INFO] [10.2.12.104:9001] Storage Server registered with 0 files
+[2025-11-21 19:26:38] [NM] [INFO] [10.2.12.104:9001] Registered file: stream_test.txt (owner: system)
+[2025-11-21 19:26:38] [NM] [INFO] [10.2.12.104:9001] Registered file: a.txt (owner: system)
+[2025-11-21 19:26:49] [NM] [INFO] [krish] New user 'krish' registered (first connection)
+[2025-11-21 19:26:56] [NM] [INFO] [krish] Received command: CREATEFOLDER docs
+[2025-11-21 19:26:56] [NM] [INFO] [krish] Folder created: docs
+[2025-11-21 19:27:00] [NM] [INFO] [krish] Received command: CREATE aa.txt
+[2025-11-21 19:27:00] [NM] [INFO] [krish] Processing CREATE command for: aa.txt
+[2025-11-21 19:27:00] [NM] [INFO] [krish] File created: aa.txt (owner: krish)
+[2025-11-21 19:27:06] [NM] [INFO] [krish] Received command: MOVE aa.txt docs
+[2025-11-21 19:27:06] [NM] [INFO] [krish] Moved file aa.txt to folder docs
+[2025-11-21 19:27:15] [NM] [ERROR] [10.2.12.104:9001] Storage Server 10.2.12.104:9001 marked as DEAD (no heartbeat)
+[2025-11-21 19:27:17] [NM] [INFO] [krish] Received command: CREATEFOLDER docs/imps
+[2025-11-21 19:27:17] [NM] [INFO] [krish] Folder created: docs/imps
+[2025-11-21 19:27:24] [NM] [INFO] [krish] Received command: CREATE bb.txt
+[2025-11-21 19:27:24] [NM] [INFO] [krish] Processing CREATE command for: bb.txt
+[2025-11-21 19:27:24] [NM] [INFO] [krish] File created: bb.txt (owner: krish)
+[2025-11-21 19:27:31] [NM] [INFO] [krish] Received command: MOVE bb.txt docs/imps
+[2025-11-21 19:27:31] [NM] [INFO] [krish] Moved file bb.txt to folder docs/imps
+[2025-11-21 19:27:56] [NM] [INFO] [krish] Received command: VIEW
+[2025-11-21 19:27:56] [NM] [INFO] [krish] Processing VIEW command with flags: 
+[2025-11-21 19:27:56] [NM] [INFO] [krish] VIEW response sent: 4 files listed (flags: )
+[2025-11-21 19:28:09] [NM] [INFO] [krish] Received command: CREATEFOLDER docs/abc
+[2025-11-21 19:28:09] [NM] [INFO] [krish] Folder created: docs/abc
+[2025-11-21 19:30:02] [NM] [INFO] [krish] Client 'krish' disconnected
+[2025-11-21 19:30:21] [NM] [INFO] Name Server starting...
+[2025-11-21 19:30:21] [NM] [INFO] [10.2.12.104:8080] Name Server IP: 10.2.12.104, Port: 8080
+[2025-11-21 19:30:21] [NM] [INFO] Heartbeat monitor started
+[2025-11-21 19:30:21] [NM] [INFO] Cache initialized: Capacity=100, Hits=0, Misses=0
+[2025-11-21 19:30:29] [NM] [INFO] [10.2.12.104:9001] Storage Server registered with 0 files
+[2025-11-21 19:30:29] [NM] [INFO] [10.2.12.104:9001] Registered file: stream_test.txt (owner: system)
+[2025-11-21 19:30:37] [NM] [INFO] [krish] New user 'krish' registered (first connection)
+[2025-11-21 19:30:42] [NM] [INFO] [krish] Received command: CREATEFOLDER doc
+[2025-11-21 19:30:42] [NM] [INFO] [krish] Folder created: doc
+[2025-11-21 19:30:49] [NM] [INFO] [krish] Received command: CREATEFOLDER doc/imp
+[2025-11-21 19:30:49] [NM] [INFO] [krish] Folder created: doc/imp
+[2025-11-21 19:30:59] [NM] [INFO] [krish] Received command: CREATE a.txt
+[2025-11-21 19:30:59] [NM] [INFO] [krish] Processing CREATE command for: a.txt
+[2025-11-21 19:30:59] [NM] [INFO] [krish] File created: a.txt (owner: krish)
+[2025-11-21 19:31:01] [NM] [ERROR] [10.2.12.104:9001] Storage Server 10.2.12.104:9001 marked as DEAD (no heartbeat)
+[2025-11-21 19:31:09] [NM] [INFO] [krish] Received command: MOVE a.txt doc
+[2025-11-21 19:31:09] [NM] [INFO] [krish] Moved file a.txt to folder doc
+[2025-11-21 19:32:37] [NM] [INFO] [krish] Received command: CREATE myfile.txt
+[2025-11-21 19:32:37] [NM] [INFO] [krish] Processing CREATE command for: myfile.txt
+[2025-11-21 19:32:37] [NM] [INFO] [krish] File created: myfile.txt (owner: krish)
+[2025-11-21 19:32:44] [NM] [INFO] [krish] Received command: WRITE myfile.txt 0
+[2025-11-21 19:32:44] [NM] [INFO] [krish] Processing WRITE command for: myfile.txt
+[2025-11-21 19:32:44] [NM] [INFO] [krish] Redirect successful: Command 'WRITE' for file 'myfile.txt' redirected to SS 10.2.12.104:9001
+[2025-11-21 19:33:07] [NM] [INFO] [krish] Received command: CHECKPOINT myfile.txt v1
+[2025-11-21 19:33:07] [NM] [INFO] [krish] Checkpoint created: v1 for file myfile.txt
+[2025-11-21 19:33:53] [NM] [INFO] [krish] Received command: WRITE myfile.txt 0
+[2025-11-21 19:33:53] [NM] [INFO] [krish] Processing WRITE command for: myfile.txt
+[2025-11-21 19:33:53] [NM] [INFO] [krish] Redirect successful: Command 'WRITE' for file 'myfile.txt' redirected to SS 10.2.12.104:9001
+[2025-11-21 19:34:09] [NM] [INFO] [krish] Received command: READ myfile.txt
+[2025-11-21 19:34:09] [NM] [INFO] [krish] Processing READ command for: myfile.txt
+[2025-11-21 19:34:09] [NM] [INFO] [krish] Redirect successful: Command 'READ' for file 'myfile.txt' redirected to SS 10.2.12.104:9001
+[2025-11-21 19:34:20] [NM] [INFO] [krish] Received command: CHECKPOINT myfile.txt v2
+[2025-11-21 19:34:20] [NM] [INFO] [krish] Checkpoint created: v2 for file myfile.txt
+[2025-11-21 19:34:28] [NM] [INFO] [krish] Received command: WRITE myfile.txt
+[2025-11-21 19:34:28] [NM] [INFO] [krish] Processing WRITE command for: myfile.txt
+[2025-11-21 19:34:28] [NM] [INFO] [krish] Redirect successful: Command 'WRITE' for file 'myfile.txt' redirected to SS 10.2.12.104:9001
+[2025-11-21 19:34:32] [NM] [INFO] [krish] Received command: WRITE myfile.txt 0
+[2025-11-21 19:34:32] [NM] [INFO] [krish] Processing WRITE command for: myfile.txt
+[2025-11-21 19:34:32] [NM] [INFO] [krish] Redirect successful: Command 'WRITE' for file 'myfile.txt' redirected to SS 10.2.12.104:9001
+[2025-11-21 19:34:53] [NM] [INFO] [krish] Received command: LISTCHECKPOINTS myfile.txt
+[2025-11-21 19:34:53] [NM] [INFO] [krish] Listed 2 checkpoints for file myfile.txt
+[2025-11-21 19:35:02] [NM] [INFO] [krish] Received command: VIEWCHECKPOINT myfile.txt v1
+[2025-11-21 19:35:02] [NM] [INFO] [krish] View checkpoint: v1 for file myfile.txt
+[2025-11-21 19:35:12] [NM] [INFO] [krish] Received command: VIEWCHECKPOINT myfile.txt v2
+[2025-11-21 19:35:12] [NM] [INFO] [krish] View checkpoint: v2 for file myfile.txt
+[2025-11-21 19:35:22] [NM] [INFO] [krish] Received command: REVERT myfile.txt v1
+[2025-11-21 19:35:22] [NM] [INFO] [krish] Reverted file myfile.txt to checkpoint v1
+[2025-11-21 19:35:28] [NM] [INFO] [krish] Received command: READ myfile.txt
+[2025-11-21 19:35:28] [NM] [INFO] [krish] Processing READ command for: myfile.txt
+[2025-11-21 19:35:28] [NM] [INFO] [krish] Redirect successful: Command 'READ' for file 'myfile.txt' redirected to SS 10.2.12.104:9001
+[2025-11-21 19:35:38] [NM] [INFO] [krish] Received command: VIEWCHECKPOINT myfile.txt v2
+[2025-11-21 19:35:38] [NM] [INFO] [krish] View checkpoint: v2 for file myfile.txt
+[2025-11-21 19:35:46] [NM] [INFO] [krish] Received command: REVERT myfile.txt v2
+[2025-11-21 19:35:46] [NM] [INFO] [krish] Reverted file myfile.txt to checkpoint v2
+[2025-11-21 19:35:51] [NM] [INFO] [krish] Received command: READ myfile.txt
+[2025-11-21 19:35:51] [NM] [INFO] [krish] Processing READ command for: myfile.txt
+[2025-11-21 19:35:51] [NM] [INFO] [krish] Redirect successful: Command 'READ' for file 'myfile.txt' redirected to SS 10.2.12.104:9001
+[2025-11-21 19:36:10] [NM] [INFO] [aadi] New user 'aadi' registered (first connection)
+[2025-11-21 19:36:26] [NM] [INFO] [krish] Received command: CREATE secret.txt
+[2025-11-21 19:36:26] [NM] [INFO] [krish] Processing CREATE command for: secret.txt
+[2025-11-21 19:36:26] [NM] [INFO] [krish] File created: secret.txt (owner: krish)
+[2025-11-21 19:36:36] [NM] [INFO] [krish] Received command: WRITE secret.txt 0
+[2025-11-21 19:36:36] [NM] [INFO] [krish] Processing WRITE command for: secret.txt
+[2025-11-21 19:36:36] [NM] [INFO] [krish] Redirect successful: Command 'WRITE' for file 'secret.txt' redirected to SS 10.2.12.104:9001
+[2025-11-21 19:36:58] [NM] [INFO] [aadi] Received command: READ secret.txt
+[2025-11-21 19:36:58] [NM] [INFO] [aadi] Processing READ command for: secret.txt
+[2025-11-21 19:36:58] [NM] [ERROR] [aadi] Redirect denied: User 'aadi' lacks R permission for 'secret.txt'
+[2025-11-21 19:37:03] [NM] [INFO] [aadi] Received command: REQUESTACCESS secret.txt R
+[2025-11-21 19:37:03] [NM] [INFO] [aadi] Access request: aadi for file secret.txt (
+[2025-11-21 19:37:09] [NM] [INFO] [aadi] Received command: REQUESTACCESS secret.txt W
+[2025-11-21 19:37:17] [NM] [INFO] [krish] Received command: VIEWREQUESTS
+[2025-11-21 19:37:17] [NM] [INFO] [krish] Viewed 1 access requests
+[2025-11-21 19:37:33] [NM] [INFO] [krish] Received command: APPROVE 1
+[2025-11-21 19:37:33] [NM] [ERROR] [krish] Unknown command received: APPROVE
+[2025-11-21 19:37:42] [NM] [INFO] [krish] Received command: APPROVE 1
+[2025-11-21 19:37:42] [NM] [ERROR] [krish] Unknown command received: APPROVE
+[2025-11-21 19:37:53] [NM] [INFO] [aadi] Received command: READ secret.txt
+[2025-11-21 19:37:53] [NM] [INFO] [aadi] Processing READ command for: secret.txt
+[2025-11-21 19:37:53] [NM] [ERROR] [aadi] Redirect denied: User 'aadi' lacks R permission for 'secret.txt'
+[2025-11-21 19:39:46] [NM] [INFO] [krish] Client 'krish' disconnected
+[2025-11-21 19:39:47] [NM] [INFO] [aadi] Client 'aadi' disconnected
+[2025-11-21 19:40:05] [NM] [INFO] Name Server starting...
+[2025-11-21 19:40:05] [NM] [INFO] [10.2.12.104:8080] Name Server IP: 10.2.12.104, Port: 8080
+[2025-11-21 19:40:05] [NM] [INFO] Heartbeat monitor started
+[2025-11-21 19:40:05] [NM] [INFO] Cache initialized: Capacity=100, Hits=0, Misses=0
+[2025-11-21 19:40:45] [NM] [INFO] [10.2.12.104:9001] Storage Server registered with 0 files
+[2025-11-21 19:40:45] [NM] [INFO] [10.2.12.104:9001] Registered file: stream_test.txt (owner: system)
+[2025-11-21 19:40:45] [NM] [INFO] [10.2.12.104:9001] Registered file: secret.txt (owner: system)
+[2025-11-21 19:40:45] [NM] [INFO] [10.2.12.104:9001] Registered file: myfile.txt (owner: system)
+[2025-11-21 19:40:57] [NM] [INFO] [krish] New user 'krish' registered (first connection)
+[2025-11-21 19:41:02] [NM] [INFO] [krish] Received command: CREATE s.txt
+[2025-11-21 19:41:02] [NM] [INFO] [krish] Processing CREATE command for: s.txt
+[2025-11-21 19:41:02] [NM] [INFO] [krish] File created: s.txt (owner: krish)
+[2025-11-21 19:41:06] [NM] [INFO] [aadi] New user 'aadi' registered (first connection)
+[2025-11-21 19:41:18] [NM] [INFO] [krish] Received command: WRITE s.txt 0 
+[2025-11-21 19:41:18] [NM] [INFO] [krish] Processing WRITE command for: s.txt
+[2025-11-21 19:41:18] [NM] [INFO] [krish] Redirect successful: Command 'WRITE' for file 's.txt' redirected to SS 10.2.12.104:9001
+[2025-11-21 19:41:25] [NM] [ERROR] [10.2.12.104:9001] Storage Server 10.2.12.104:9001 marked as DEAD (no heartbeat)
+[2025-11-21 19:41:31] [NM] [INFO] [aadi] Received command: READ s.txt
+[2025-11-21 19:41:31] [NM] [INFO] [aadi] Processing READ command for: s.txt
+[2025-11-21 19:41:31] [NM] [ERROR] [aadi] Redirect denied: User 'aadi' lacks R permission for 's.txt'
+[2025-11-21 19:41:37] [NM] [INFO] [aadi] Received command: WRITE s.txt
+[2025-11-21 19:41:37] [NM] [INFO] [aadi] Processing WRITE command for: s.txt
+[2025-11-21 19:41:37] [NM] [ERROR] [aadi] Redirect denied: User 'aadi' lacks W permission for 's.txt'
+[2025-11-21 19:41:45] [NM] [INFO] [aadi] Received command: REQUESTACCESS s.txt R
+[2025-11-21 19:41:45] [NM] [INFO] [aadi] Access request: aadi for file s.txt (
+[2025-11-21 19:41:52] [NM] [INFO] [aadi] Received command: REQUESTACCESS s.txt W
+[2025-11-21 19:42:02] [NM] [INFO] [krish] Received command: VIEWREQUESTS
+[2025-11-21 19:42:02] [NM] [INFO] [krish] Viewed 1 access requests
+[2025-11-21 19:42:08] [NM] [INFO] [krish] Received command: APPROVE 1
+[2025-11-21 19:42:21] [NM] [INFO] [aadi] Received command: READ s.txt
+[2025-11-21 19:42:21] [NM] [INFO] [aadi] Processing READ command for: s.txt
+[2025-11-21 19:42:21] [NM] [ERROR] [aadi] Redirect denied: User 'aadi' lacks R permission for 's.txt'
+[2025-11-21 19:42:30] [NM] [INFO] [krish] Received command: VIEWREQUESTS
+[2025-11-21 19:42:30] [NM] [INFO] [krish] Viewed 0 access requests
+[2025-11-21 19:47:22] [NM] [INFO] [krish] Client 'krish' disconnected
+[2025-11-21 19:47:22] [NM] [INFO] [aadi] Client 'aadi' disconnected
+[2025-11-21 19:47:47] [NM] [INFO] Name Server starting...
+[2025-11-21 19:47:47] [NM] [INFO] [10.2.12.104:8080] Name Server IP: 10.2.12.104, Port: 8080
+[2025-11-21 19:47:47] [NM] [INFO] Heartbeat monitor started
+[2025-11-21 19:47:47] [NM] [INFO] Cache initialized: Capacity=100, Hits=0, Misses=0
+[2025-11-21 19:47:51] [NM] [INFO] [10.2.12.104:9001] Storage Server registered with 0 files
+[2025-11-21 19:47:51] [NM] [INFO] [10.2.12.104:9001] Registered file: stream_test.txt (owner: system)
+[2025-11-21 19:47:51] [NM] [INFO] [10.2.12.104:9001] Registered file: secret.txt (owner: system)
+[2025-11-21 19:47:51] [NM] [INFO] [10.2.12.104:9001] Registered file: s.txt (owner: system)
+[2025-11-21 19:47:51] [NM] [INFO] [10.2.12.104:9001] Registered file: myfile.txt (owner: system)
+[2025-11-21 19:48:34] [NM] [INFO] Name Server starting...
+[2025-11-21 19:48:34] [NM] [INFO] [10.2.12.104:8080] Name Server IP: 10.2.12.104, Port: 8080
+[2025-11-21 19:48:34] [NM] [INFO] Heartbeat monitor started
+[2025-11-21 19:48:34] [NM] [INFO] Cache initialized: Capacity=100, Hits=0, Misses=0
+[2025-11-21 19:48:39] [NM] [INFO] [10.2.12.104:9001] Storage Server registered with 0 files
+[2025-11-21 19:48:39] [NM] [INFO] [10.2.12.104:9001] Registered file: stream_test.txt (owner: system)
+[2025-11-21 19:48:57] [NM] [INFO] [krish] New user 'krish' registered (first connection)
+[2025-11-21 19:49:10] [NM] [INFO] [krish] Received command: CREATE secret.txt
+[2025-11-21 19:49:10] [NM] [INFO] [krish] Processing CREATE command for: secret.txt
+[2025-11-21 19:49:10] [NM] [INFO] [krish] File created: secret.txt (owner: krish)
+[2025-11-21 19:49:14] [NM] [ERROR] [10.2.12.104:9001] Storage Server 10.2.12.104:9001 marked as DEAD (no heartbeat)
+[2025-11-21 19:49:18] [NM] [INFO] [krish] Received command: WRITE secret.txt 0
+[2025-11-21 19:49:18] [NM] [INFO] [krish] Processing WRITE command for: secret.txt
+[2025-11-21 19:49:18] [NM] [INFO] [krish] Redirect successful: Command 'WRITE' for file 'secret.txt' redirected to SS 10.2.12.104:9001
+[2025-11-21 19:49:31] [NM] [INFO] [aadi] New user 'aadi' registered (first connection)
+[2025-11-21 19:49:38] [NM] [INFO] [aadi] Received command: READ secret.txt
+[2025-11-21 19:49:38] [NM] [INFO] [aadi] Processing READ command for: secret.txt
+[2025-11-21 19:49:38] [NM] [ERROR] [aadi] Redirect denied: User 'aadi' lacks R permission for 'secret.txt'
+[2025-11-21 19:49:45] [NM] [INFO] [aadi] Received command: READ secret.txt
+[2025-11-21 19:49:45] [NM] [INFO] [aadi] Processing READ command for: secret.txt
+[2025-11-21 19:49:45] [NM] [ERROR] [aadi] Redirect denied: User 'aadi' lacks R permission for 'secret.txt'
+[2025-11-21 19:49:59] [NM] [INFO] [aadi] Received command: REQUESTACCESS secret.txt R
+[2025-11-21 19:49:59] [NM] [INFO] [aadi] Access request: aadi for file secret.txt (
+[2025-11-21 19:50:04] [NM] [INFO] [aadi] Received command: REQUESTACCESS secret.txt W
+[2025-11-21 19:50:10] [NM] [INFO] [krish] Received command: VIEWREQUESTS
+[2025-11-21 19:50:10] [NM] [INFO] [krish] Viewed 1 access requests
+[2025-11-21 19:50:16] [NM] [INFO] [krish] Received command: APPROVE 1
+[2025-11-21 19:50:23] [NM] [INFO] [aadi] Received command: READ secret.txt
+[2025-11-21 19:50:23] [NM] [INFO] [aadi] Processing READ command for: secret.txt
+[2025-11-21 19:50:23] [NM] [ERROR] [aadi] Redirect denied: User 'aadi' lacks R permission for 'secret.txt'
+[2025-11-21 19:50:36] [NM] [INFO] [krish] Received command: VIEWREQUESTS
+[2025-11-21 19:50:36] [NM] [INFO] [krish] Viewed 0 access requests
+[2025-11-21 19:52:36] [NM] [INFO] [krish] Client 'krish' disconnected
+[2025-11-21 19:52:36] [NM] [INFO] [aadi] Client 'aadi' disconnected
+[2025-11-21 19:53:11] [NM] [INFO] Name Server starting...
+[2025-11-21 19:53:11] [NM] [INFO] [10.2.12.104:8080] Name Server IP: 10.2.12.104, Port: 8080
+[2025-11-21 19:53:11] [NM] [INFO] Heartbeat monitor started
+[2025-11-21 19:53:11] [NM] [INFO] Cache initialized: Capacity=100, Hits=0, Misses=0
+[2025-11-21 19:53:14] [NM] [INFO] [10.2.12.104:9001] Storage Server registered with 0 files
+[2025-11-21 19:53:14] [NM] [INFO] [10.2.12.104:9001] Registered file: stream_test.txt (owner: system)
+[2025-11-21 19:53:19] [NM] [INFO] [krish] New user 'krish' registered (first connection)
+[2025-11-21 19:53:24] [NM] [INFO] [krish] Received command: CREATE secret.txt
+[2025-11-21 19:53:24] [NM] [INFO] [krish] Processing CREATE command for: secret.txt
+[2025-11-21 19:53:24] [NM] [INFO] [krish] File created: secret.txt (owner: krish)
+[2025-11-21 19:53:33] [NM] [INFO] [krish] Received command: WRITE secret.txt 0
+[2025-11-21 19:53:33] [NM] [INFO] [krish] Processing WRITE command for: secret.txt
+[2025-11-21 19:53:33] [NM] [INFO] [krish] Redirect successful: Command 'WRITE' for file 'secret.txt' redirected to SS 10.2.12.104:9001
+[2025-11-21 19:53:51] [NM] [ERROR] [10.2.12.104:9001] Storage Server 10.2.12.104:9001 marked as DEAD (no heartbeat)
+[2025-11-21 19:53:56] [NM] [INFO] [aadi] New user 'aadi' registered (first connection)
+[2025-11-21 19:54:53] [NM] [INFO] [aadi] Received command: REQUESTACCESS secret.txt R
+[2025-11-21 19:54:53] [NM] [INFO] [aadi] Access request: aadi for file secret.txt (
+[2025-11-21 19:55:03] [NM] [INFO] [krish] Received command: VIEWREQUESTS
+[2025-11-21 19:55:03] [NM] [INFO] [krish] Viewed 1 access requests
+[2025-11-21 19:55:10] [NM] [INFO] [krish] Received command: APPROVE 0
+[2025-11-21 19:55:16] [NM] [INFO] [krish] Received command: APPROVE 1
+[2025-11-21 19:55:16] [NM] [INFO] [krish] Access granted: aadi -> 
+[2025-11-21 19:55:20] [NM] [INFO] [krish] Received command: APPROVE 0
+[2025-11-21 19:55:30] [NM] [INFO] [aadi] Received command: READ secret.txt
+[2025-11-21 19:55:30] [NM] [INFO] [aadi] Processing READ command for: secret.txt
+[2025-11-21 19:55:30] [NM] [ERROR] [aadi] Redirect denied: User 'aadi' lacks R permission for 'secret.txt'
+[2025-11-21 19:55:49] [NM] [INFO] [aadi] Received command: REQUESTACCESS secret.txt R
+[2025-11-21 19:55:57] [NM] [INFO] [aadi] Received command: REQUESTACCESS secret.txt R
+[2025-11-21 19:56:08] [NM] [INFO] [aadi] Received command: REQUESTACCESS secret.txt W
+[2025-11-21 20:03:05] [NM] [INFO] Name Server starting...
+[2025-11-21 20:03:05] [NM] [INFO] [10.2.12.104:8080] Name Server IP: 10.2.12.104, Port: 8080
+[2025-11-21 20:03:05] [NM] [INFO] Heartbeat monitor started
+[2025-11-21 20:03:05] [NM] [INFO] Cache initialized: Capacity=100, Hits=0, Misses=0
+[2025-11-21 20:03:09] [NM] [INFO] [10.2.12.104:9001] Storage Server registered with 0 files
+[2025-11-21 20:03:09] [NM] [INFO] [10.2.12.104:9001] Registered file: stream_test.txt (owner: system)
+[2025-11-21 20:03:14] [NM] [INFO] [krish] New user 'krish' registered (first connection)
+[2025-11-21 20:03:18] [NM] [INFO] [krish] Received command: CREATE secret.txt
+[2025-11-21 20:03:18] [NM] [INFO] [krish] Processing CREATE command for: secret.txt
+[2025-11-21 20:03:18] [NM] [INFO] [krish] File created: secret.txt (owner: krish)
+[2025-11-21 20:03:25] [NM] [INFO] [krish] Received command: WRITE secret.txt 0
+[2025-11-21 20:03:25] [NM] [INFO] [krish] Processing WRITE command for: secret.txt
+[2025-11-21 20:03:25] [NM] [INFO] [krish] Redirect successful: Command 'WRITE' for file 'secret.txt' redirected to SS 10.2.12.104:9001
+[2025-11-21 20:03:39] [NM] [INFO] [aadi] New user 'aadi' registered (first connection)
+[2025-11-21 20:03:44] [NM] [INFO] [aadi] Received command: READ secret.txt
+[2025-11-21 20:03:44] [NM] [INFO] [aadi] Processing READ command for: secret.txt
+[2025-11-21 20:03:44] [NM] [ERROR] [aadi] Redirect denied: User 'aadi' lacks R permission for 'secret.txt'
+[2025-11-21 20:03:45] [NM] [ERROR] [10.2.12.104:9001] Storage Server 10.2.12.104:9001 marked as DEAD (no heartbeat)
+[2025-11-21 20:03:51] [NM] [INFO] [aadi] Received command: REQUESTACCESS secret.txt R
+[2025-11-21 20:03:51] [NM] [INFO] [aadi] Access request: aadi for file secret.txt (R)
+[2025-11-21 20:04:19] [NM] [INFO] [krish] Received command: VIEWREQUESTS
+[2025-11-21 20:04:19] [NM] [INFO] [krish] Viewed 1 access requests
+[2025-11-21 20:04:28] [NM] [INFO] [krish] Received command: APPROVE 1
+[2025-11-21 20:04:28] [NM] [INFO] [krish] Access granted: aadi -> R on secret.txt
+[2025-11-21 20:04:38] [NM] [INFO] [aadi] Received command: READ secret.txt
+[2025-11-21 20:04:38] [NM] [INFO] [aadi] Processing READ command for: secret.txt
+[2025-11-21 20:04:38] [NM] [INFO] [aadi] Redirect successful: Command 'READ' for file 'secret.txt' redirected to SS 10.2.12.104:9001
+[2025-11-21 20:04:47] [NM] [INFO] [krish] Received command: CREATE s.txt
+[2025-11-21 20:04:47] [NM] [INFO] [krish] Processing CREATE command for: s.txt
+[2025-11-21 20:04:47] [NM] [INFO] [krish] File created: s.txt (owner: krish)
+[2025-11-21 20:04:58] [NM] [INFO] [krish] Received command: WRTIE ss.txt 0
+[2025-11-21 20:04:58] [NM] [ERROR] [krish] Unknown command received: WRTIE
+[2025-11-21 20:05:21] [NM] [INFO] [krish] Received command: WRITE ss.txt 0
+[2025-11-21 20:05:21] [NM] [INFO] [krish] Processing WRITE command for: ss.txt
+[2025-11-21 20:05:21] [NM] [ERROR] [krish] Redirect failed: File 'ss.txt' not found
+[2025-11-21 20:05:37] [NM] [INFO] [krish] Received command: WRITE s.txt 0
+[2025-11-21 20:05:37] [NM] [INFO] [krish] Processing WRITE command for: s.txt
+[2025-11-21 20:05:37] [NM] [INFO] [krish] Redirect successful: Command 'WRITE' for file 's.txt' redirected to SS 10.2.12.104:9001
+[2025-11-21 20:05:54] [NM] [INFO] [aadi] Received command: REQUESTACCESS s.txt R
+[2025-11-21 20:05:54] [NM] [INFO] [aadi] Access request: aadi for file s.txt (R)
+[2025-11-21 20:06:02] [NM] [INFO] [aadi] Received command: REQUESTACCESS s.txt W
+[2025-11-21 20:06:02] [NM] [INFO] [aadi] Access request: aadi for file s.txt (W)
+[2025-11-21 20:06:09] [NM] [INFO] [krish] Received command: VIEWREQUESTS
+[2025-11-21 20:06:09] [NM] [INFO] [krish] Viewed 2 access requests
+[2025-11-21 20:06:21] [NM] [INFO] [krish] Received command: APPROVE 2
+[2025-11-21 20:06:21] [NM] [INFO] [krish] Access granted: aadi -> R on s.txt
+[2025-11-21 20:06:30] [NM] [INFO] [krish] Received command: VIEWREQUESTS
+[2025-11-21 20:06:30] [NM] [INFO] [krish] Viewed 1 access requests
+[2025-11-21 20:06:35] [NM] [INFO] [krish] Received command: DENY 1
+[2025-11-21 20:06:40] [NM] [INFO] [aadi] Received command: READ s.txt
+[2025-11-21 20:06:40] [NM] [INFO] [aadi] Processing READ command for: s.txt
+[2025-11-21 20:06:40] [NM] [INFO] [aadi] Redirect successful: Command 'READ' for file 's.txt' redirected to SS 10.2.12.104:9001
+[2025-11-21 20:06:45] [NM] [INFO] [aadi] Received command: WRITE s.txt 0
+[2025-11-21 20:06:45] [NM] [INFO] [aadi] Processing WRITE command for: s.txt
+[2025-11-21 20:06:45] [NM] [ERROR] [aadi] Redirect denied: User 'aadi' lacks W permission for 's.txt'
+[2025-11-21 20:20:50] [NM] [INFO] [krish] Client 'krish' disconnected
+[2025-11-21 20:20:51] [NM] [INFO] [aadi] Client 'aadi' disconnected
